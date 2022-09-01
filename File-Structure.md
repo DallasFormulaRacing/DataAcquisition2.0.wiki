@@ -63,7 +63,7 @@ flowchart LR
   * Platform Layer
     * The components defined the previous two layers will be put together here, and called from `main.cpp`
     * May consist of anything that is very low-level (e.g., peripherals)
-    * **Platform-dependent** code (although, ST's HAL & ARM's Mbed libraries should take care of most of this)
+    * **Platform-dependent** code in respect to the microcontroller board (although, ST's HAL & ARM's Mbed libraries should take care of most of this)
 
 ```mermaid
 flowchart LR
@@ -94,7 +94,7 @@ flowchart LR
     
 
     Platform-->Component_Assembly("Component Assembly Code"):::yellow
-    Platform-->VERY_Low_Level_Component_Code("VERY Low Level Component Code"):::yellow
+    Platform-->Platform_Dependent_Code("Platform (Board) Dependent Code"):::yellow
     Platform-->Peripherals("Peripherals"):::yellow
 
 ```
