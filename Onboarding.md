@@ -28,7 +28,7 @@
 
 ### Remarks
 * The Mbed Online Compiler is deprecated and replaced with ARM's Keil Studio
-* Keil Studio is essentially the browser-based version of Mbed Studio — the layout and GUI are almost exactly the same. Personally, Mbed Studio is preferred due to faster error-catching, slightly more syntax highlighting, offline programming, and a more convenient way of running the code on the board. However, you are free to use whichever dev environment you like.
+* Keil Studio is essentially the browser-based version of Mbed Studio — the layout and GUI are almost exactly the same. Personally, Mbed Studio is preferred due to faster error-catching, slightly more syntax highlighting, offline programming, access to terminal/serial monitor, and a more convenient way of running the code on the board. However, you are free to use whichever dev environment you like.
 * Perhaps in the future we will explore the Mbed CLI to take advantage of the build system and move to a more robust dev environment, such as Visual Studio Code
 
 <br/>
