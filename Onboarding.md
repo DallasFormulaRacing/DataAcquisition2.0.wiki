@@ -1,5 +1,38 @@
-## STM32
-TODO
+## STM32 Development Environment
+* **Primary language**: C++
+* **Library**: Mbed OS 6
+* ARM's Mbed library abstracts away ST's HAL library, which abstracts the hardware and bare-metal code. This allows us to program in such a way that is somewhat similar to Arduino — with ease
+* It is worth noting that, if necessary, developers still have access to HAL and programming in C
+* However, the Mbed library cannot be used in C files
+
+### Installations
+* Updating the microcontroller
+  * Install and run the [ST-Link Driver](https://os.mbed.com/teams/st/wiki/ST-Link-Driver)
+    * Follow the instructions in `readme.txt`
+  * Install [Nucleo Firmware](https://os.mbed.com/teams/ST/wiki/Nucleo-Firmware)
+    * Run `ST-LinkUpgrade.exe`
+    * At this point, connect the STM32 board to your PC with the USB cable
+    * Click Connect > confirm Yes to update the board's firmware
+    * Your board is now ready to program!
+* Setting up Mbed
+  * [What Is Mbed OS (STM32)](https://www.youtube.com/watch?v=njYVIu0PyfQ&ab_channel=HamedAdefuwa)
+  * Create an account at [Mbed's website](https://os.mbed.com/)
+  * Install the [Mbed Studio IDE](https://os.mbed.com/studio/)
+  * Now, let's test the board and dev environment with a traditional blink LED program!
+    * Create a new program
+    * **Example program**: `mbed-os-example-blinky`, under "MBED OS 6"
+    * **Select target**: `NUCLEO-F446RE`
+    * Make this the active program
+    * Build the program by clicking the hammer (Mbed uses CMake, so the first build will take the longest)
+    * Click the run button to upload the binaries to the board — done!
+
+### Remarks
+* The Mbed Online Compiler is deprecated and replaced with ARM's Keil Studio
+* Keil Studio is essentially the browser-based version of Mbed Studio — the layout and GUI are almost exactly the same. Personally, Mbed Studio is preferred due to faster error-catching, slightly more syntax highlighting, offline programming, and a more convenient way of running the code on the board. However, you are free to use whichever dev environment you like.
+* Perhaps in the future we will explore the Mbed CLI to take advantage of the build system and move to a more robust dev environment, such as Visual Studio Code
+
+<br/>
+<br/>
 
 ## Version Control
 ### Git — Local Repo
