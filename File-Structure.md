@@ -17,7 +17,6 @@ flowchart LR
     subgraph DAQ Workspace
         direction LR
         DAQ_System:::blue
-        DAQ_System-->Includes("inc")
         DAQ_System-->Source("src")
         Source-->Adapters("Adapters")
         Source-->Application("Application")
@@ -30,7 +29,6 @@ flowchart LR
     
     subgraph Sensor1 Workspace
         direction LR
-        Sensor1_Workspace-->Sensor1_Includes("inc")
         Sensor1_Workspace-->Sensor1_Source("src")
         Sensor1_Source-->Sensor1_Main("main.cpp"):::green
         Sensor1_Source-->Sensor1_Interface("Interface Files")
@@ -38,10 +36,9 @@ flowchart LR
 
     subgraph Sensor2 Workspace
         direction LR
-        Sensor2_Workspace-->Sensor2_Includes("inc")
         Sensor2_Workspace-->Sensor2_Source("src")
-        Sensor2_Workspace--->Sensor2_Main("main.cpp"):::green
-        Sensor2_Workspace--->Sensor2_Interface("Interface Files")
+        Sensor2_Source-->Sensor2_Main("main.cpp"):::green
+        Sensor2_Source-->Sensor2_Interface("Interface Files")
     end
     
 
