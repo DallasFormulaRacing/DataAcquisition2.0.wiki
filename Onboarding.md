@@ -65,5 +65,5 @@ The following are suggestions, not constraints:
 * Typically, using `git clone https://github.com/...` would suffice
 * However, our codebase is dependent on the Mbed OS library — a repo maintained by ARM.
 * To add it to our codebase while having our dependencies updated at all times, we will be using Mbed as a [git submodule](https://www.youtube.com/watch?v=eJrh5IjWSGM&ab_channel=CameronMcKenzie)
-* Instead, use `git clone --recurse-submodules https:://github.com/...` to clone our DAQ repo and Mbed OS in one command
+* Instead, use `git clone --branch develop --recurse-submodules https:://github.com/...` to clone our DAQ repo and Mbed OS in one command, and to begin in our collaborative branch
 * If done correctly, you should see the `DAQ_System/mbed-os/` folder
