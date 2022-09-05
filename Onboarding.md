@@ -57,6 +57,13 @@
 ### Remarks
 The following are suggestions, not constraints:
 * You do not necessarily have to use the command tool frequently
-* Consider GUI apps (e.g. SourceTree, GitKraken, etc.)
+* Consider GUI apps (e.g. SourceTree, GitKraken, etc.). Having tried both, my personal suggestion is GitKraken.
 * However, I highly recommend understanding the purpose of each commands & the typical order of using them
 * Keep in mind, GUI apps do not provide all functionality — they are still useful visual
+
+### Downloading the Codebase
+* Typically, using `git clone https://github.com/...` would suffice
+* However, our codebase is dependent on the Mbed OS library — a repo maintained by ARM.
+* To add it to our codebase while having our dependencies updated at all times, we will be using Mbed as a [git submodule](https://www.youtube.com/watch?v=eJrh5IjWSGM&ab_channel=CameronMcKenzie)
+* Instead, use `git clone --recurse-submodules https:://github.com/...` to clone our DAQ repo and Mbed OS in one command
+* If done correctly, you should see the `DAQ_System/mbed-os/` folder
