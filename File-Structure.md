@@ -1,6 +1,5 @@
 ## Overall Repo
-* `DAQ_System` folder will be the workspace intended to be the final deliverable. This is the actual codebase we are working towards.
-* The `Sensor_Prototyping` folder will be a nest of workspaces, one for each sensor or external device. It was opted for this approach to help maintain each individual workspace as we first start interfacing with external devices without having a plethora of repositories.
+* The `DAQ_System` folder will be the workspace intended to be the final deliverable. This is the actual codebase we are working towards.
 
 ```mermaid
 flowchart LR
@@ -12,35 +11,17 @@ flowchart LR
     root["DataAcquisition2.0"]--->DAQ_System("DAQ_System")
     root-->Docs("Docs");
     root-->Images("Images")
-    root-->Sensor_Prototyping("Sensor_Prototyping")
 
     subgraph DAQ Workspace
         direction LR
         DAQ_System:::blue
         DAQ_System-->Source("src")
+        DAQ_System-->mbed-os("mbed-os")
         Source-->Adapters("Adapters")
         Source-->Application("Application")
         Source-->Platform("Platform")
         Source-->DAQ_Main("main.cpp"):::green
     end
-
-    Sensor_Prototyping-->Sensor1_Workspace("Sensor1"):::blue
-    Sensor_Prototyping-->Sensor2_Workspace("Sensor2"):::blue
-    
-    subgraph Sensor1 Workspace
-        direction LR
-        Sensor1_Workspace-->Sensor1_Source("src")
-        Sensor1_Source-->Sensor1_Main("main.cpp"):::green
-        Sensor1_Source-->Sensor1_Interface("Interface Files")
-    end
-
-    subgraph Sensor2 Workspace
-        direction LR
-        Sensor2_Workspace-->Sensor2_Source("src")
-        Sensor2_Source-->Sensor2_Main("main.cpp"):::green
-        Sensor2_Source-->Sensor2_Interface("Interface Files")
-    end
-    
 
 ```
 #### Legend
@@ -69,11 +50,8 @@ flowchart LR
     classDef green fill:#6ad98b,stroke:#000,color:#000
     classDef yellow fill:#f2d994,stroke:#000,color:#000
 
-    
-
     direction LR
     DAQ_System:::blue
-    DAQ_System-->Includes("inc")
     DAQ_System--->Source("src")
 
     Source-->Adapters("Adapters")
@@ -89,7 +67,6 @@ flowchart LR
     Application-->Application_LED("LED")-->Application_LED_High_Level("LED High-Level (Behavior) Code"):::yellow
     Application-->Application_Utilities("Utilites")
     
-
     Platform-->Component_Assembly("Component Assembly Code"):::yellow
     Platform-->Platform_Dependent_Code("Platform (Board) Dependent Code"):::yellow
     Platform-->Peripherals("Peripherals"):::yellow
