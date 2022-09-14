@@ -61,6 +61,9 @@ The following are suggestions, not constraints:
 * However, I highly recommend understanding the purpose of each commands & the typical order of using them
 * Keep in mind, GUI apps do not provide all functionality — they are still useful visual
 
+<br/>
+<br/>
+
 ## Downloading the Codebase
 * Typically, using `git clone https://github.com/...` would suffice
 * However, our codebase is dependent on the Mbed OS library — a repo maintained by ARM.
