@@ -1,5 +1,5 @@
 To enable line-by-line debugging, do the following:
-* Navigate to `DataAcquisition2.0/mbed-os/tools/profiles/debug.json`
+* Navigate to `DAQ_System/mbed-os/tools/profiles/debug.json`
 * Under `ARMC6.common`, you will see the line: `"-c", "--target=arm-arm-none-eabi", "-mthumb", "-g", "-O1"`
 * Change `-O0` to `-O1`
 
