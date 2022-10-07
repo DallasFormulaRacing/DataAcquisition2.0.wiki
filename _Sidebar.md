@@ -1,6 +1,7 @@
 [🏁 Home](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki)
 
 **General**
+- [Branch Naming Convention](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/branch-naming-convention)
 - [Debugging](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/debugging)
 
 **Architecture & Design**
