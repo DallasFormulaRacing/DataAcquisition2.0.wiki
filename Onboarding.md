@@ -5,6 +5,8 @@
 * It is worth noting that, if necessary, developers still have access to HAL and programming in C
 * However, the Mbed library cannot be used in C files
 
+Note: To familiarize with the [lines of STM32 microcontrollers](https://www.youtube.com/watch?v=rfBeq-Fu0hc)
+
 ### Installations
 * Updating the microcontroller
   * Install and run the [ST-Link Driver](https://os.mbed.com/teams/st/wiki/ST-Link-Driver)
