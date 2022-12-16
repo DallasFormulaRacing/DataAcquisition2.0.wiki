@@ -3,6 +3,7 @@
 **General**
 - [Branch Naming Convention](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/branch-naming-convention)
 - [Debugging](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/debugging)
+- [Viewing Serial Output](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/viewing-serial-output)
 
 **Architecture & Design**
 - [Hardware Implementation](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/hardware-implementation)
@@ -11,6 +12,7 @@
 
 **Learning Resources**
 - [Onboarding](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/onboarding)
+
 
 **Miscellaneous**
 
