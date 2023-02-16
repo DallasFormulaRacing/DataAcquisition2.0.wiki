@@ -18,3 +18,4 @@
 **Miscellaneous**
 
 **Outdated**
+- [Minimal Implementations](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Minimal-Implementations)
