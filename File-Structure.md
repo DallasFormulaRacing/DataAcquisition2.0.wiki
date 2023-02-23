@@ -17,8 +17,8 @@ flowchart LR
         DAQ_System:::blue
         DAQ_System-->Source("src")
         DAQ_System-->mbed-os("mbed-os")
-        Source-->Adapters("Adapters")
         Source-->Application("Application")
+        Source-->Adapters("Adapters")
         Source-->Platform("Platform")
         Source-->DAQ_Main("main.cpp"):::green
     end
@@ -54,8 +54,8 @@ flowchart LR
     DAQ_System:::blue
     DAQ_System--->Source("src")
 
-    Source-->Adapters("Adapters")
     Source-->Application("Application")
+    Source-->Adapters("Adapters")
     Source-->Platform("Platform")
     Source-->DAQ_Main("main.cpp"):::green
     
