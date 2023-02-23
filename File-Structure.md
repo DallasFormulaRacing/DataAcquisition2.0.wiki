@@ -29,20 +29,6 @@ flowchart LR
 * Green — Main file of the workspace
 
 ## DAQ_System Workspace
-* In favor of creating robust, re-usable code, we will have hierarchy of layers:
-  * Adapters Layer
-    * Consists of anything requiring a connection or port to the outside world
-    * Will consist of libraries to easily make use of the sensors and external devices
-    * **Product-specific** code
-  * Application Layer
-    * Code from a high-level view
-    * Will mostly consist of logic rather than nitty-gritty details
-    * Will **not** be constrained to a particular product. Instead, it will support the libraries, provided that the "interfaces" are implemented (e.g., a variety of LEDs, not just one)
-  * Platform Layer
-    * The components defined the previous two layers will be put together here, and called from `main.cpp`
-    * May consist of anything that is very low-level (e.g., peripherals)
-    * **Platform-dependent** code in respect to the microcontroller board (although, ST's HAL & ARM's Mbed libraries should take care of most of this)
-
 ```mermaid
 flowchart LR
     %% Colors %%
