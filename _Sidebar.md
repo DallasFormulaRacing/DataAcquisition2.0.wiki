@@ -1,12 +1,8 @@
 [🏁 Home](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki)
 
-**General**
-- 
-- [Hardware Design](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Hardware-Design)
-
-
 **Hardware Design**
 - Linear Potentiometers
+
 
 **Firmware Design**
 - [Tech Stack](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tech-Stack)
@@ -14,6 +10,7 @@
 - [File Structure](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/file-structure)
 - State Machine
 - Sync & Async Components
+
 
 **Tools**
 - [Viewing Serial Output](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/viewing-serial-output)
