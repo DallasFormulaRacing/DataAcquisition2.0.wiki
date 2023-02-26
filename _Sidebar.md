@@ -1,16 +1,26 @@
 [🏁 Home](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki)
 
 **Hardware Design**
-- Linear Potentiometers
+- [Storage](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Storage)
+- [Linear Potentiometers](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Linear-Potentiometers)
+- [Air Pressure](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Air-Pressure)
+- [Accelerometer](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Accelerometer)
+- [Gyroscope](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Gyroscope)
+- [Magnetometer](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Magnetometer)
+- [GPS](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/GPS)
+- [Strain Gauges](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Strain-Gauges)
+- [Tire Temps](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tire-Temps)
+- [CAN Transceiver](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/CAN-Transceiver)
 
 
 **Firmware Design**
 - [Tech Stack](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tech-Stack)
 - [Architecture Overview](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Architecture-Overview)
 - [File Structure](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/file-structure)
-- State Machine
+- [State Machine](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/State-Machine)
 - [RTOS](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/RTOS)
-- Sync & Async Components
+- [Sync & Async Components](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Sync-&-Async-Components)
+- [Digital Signal Processing (DSP)](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Digital-Signal-Processing-(DSP))
 
 
 **Tools**
