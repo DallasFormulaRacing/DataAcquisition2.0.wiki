@@ -9,6 +9,7 @@
 - [Architecture Overview](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Architecture-Overview)
 - [File Structure](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/file-structure)
 - State Machine
+- [RTOS](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/RTOS)
 - Sync & Async Components
 
 
