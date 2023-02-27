@@ -10,7 +10,7 @@
 - [GPS](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/GPS)
 - [Strain Gauges](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Strain-Gauges)
 - [Tire Temps](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tire-Temps)
-- [CAN Transceiver](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/CAN-Transceiver)
+- [ECU](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/ECU)
 
 
 **Firmware Design**
