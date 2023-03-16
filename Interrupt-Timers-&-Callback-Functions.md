@@ -6,6 +6,7 @@
 * Expires once
 * Does not reload and recur
 * Uses Mbed's [Timeout class](https://os.mbed.com/docs/mbed-os/v6.15/apis/timeout.html)
+  * Low-power, smaller resolution alternative: [LowPowerTimeout class](https://os.mbed.com/docs/mbed-os/v6.15/apis/lowpowertimeout.html)
 ```c++
 using OneShotTimer = Timeout;
 
@@ -30,6 +31,7 @@ int main() {
 * Expires repeatedly
 * Immediately restarts itself
 * Uses Mbed's [Ticker class](https://os.mbed.com/docs/mbed-os/v6.15/apis/ticker.html)
+  * Low-power, smaller resolution alternative: [LowPowerTicker](https://os.mbed.com/docs/mbed-os/v6.15/apis/lowpowerticker.html)
 ```c++
 using AutoReloadTimer = Ticker;
 
