@@ -1,12 +1,16 @@
 
-Steering research: Box > 05 folder> Engineering > Steering > Projects > Tie-Rod Load Sensor > Research
+Steering Team's research: `Box > 05 folder> Engineering > Steering > Projects > Tie-Rod Load Sensor > Research`
 
-[Product Link](https://www.seeedstudio.com/Grove-ADC-for-Load-Cell-HX711-p-4361.html?utm_source=blog&utm_medium=blog)
+## Parts
+* [Product Link](https://www.seeedstudio.com/Grove-ADC-for-Load-Cell-HX711-p-4361.html?utm_source=blog&utm_medium=blog)
+* [HX711 IC Datasheet](https://cdn.sparkfun.com/assets/learn_tutorials/5/4/6/hx711F_EN.pdf)
+* Each element has two strain gauges
+  * One is axial
+  * One is lateral
 
-[HX711 IC Datasheet](https://cdn.sparkfun.com/assets/learn_tutorials/5/4/6/hx711F_EN.pdf)
+[Library](https://github.com/bogde/HX711)
 
-
-
+## Articles
 * [Fundamentals](https://www.hbm.com/en/7074/strain-gauge-fundamentals/)
 * [More stuff](https://www.iqsdirectory.com/articles/load-cell/strain-gauge.html)
 * [Basics](https://www.hbm.com/en/6896/strain-measurement-basics/)
@@ -17,8 +21,10 @@ Load Cell vs Strain Gauges
 * https://learn.sparkfun.com/tutorials/getting-started-with-load-cells/all
 * https://www.800loadcel.com/load-cell-and-strain-gauge-basics.html
 
-
-[Library](https://github.com/bogde/HX711)
-
 Examples
 * https://github.com/sparkfun/HX711-Load-Cell-Amplifier/tree/master
+
+## Plan
+* Starting with linear strain gauges for the tire rods
+* Poisson bridge for the axial column
+* Calculate epsilon, the strain
