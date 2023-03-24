@@ -1,4 +1,6 @@
-[Product Link](https://www.mouser.com/ProductDetail/Seeed-Studio/101020712?qs=wnTfsH77Xs6TZev5XrDa8w%3D%3D)
+[Product Link](https://www.seeedstudio.com/Grove-ADC-for-Load-Cell-HX711-p-4361.html?utm_source=blog&utm_medium=blog)
+
+[HX711 IC Datasheet](https://www.digikey.com/htmldatasheets/production/1836471/0/0/1/hx711.html#:~:text=technology%2C%20HX711%20is%20a%20precision,directly%20with%20a%20bridge%20sensor.)
 
 
 
