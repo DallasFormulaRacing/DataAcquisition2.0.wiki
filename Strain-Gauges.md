@@ -1,3 +1,6 @@
+
+Steering research: Box > 05 folder> Engineering > Steering > Projects > Tie-Rod Load Sensor > Research
+
 [Product Link](https://www.seeedstudio.com/Grove-ADC-for-Load-Cell-HX711-p-4361.html?utm_source=blog&utm_medium=blog)
 
 [HX711 IC Datasheet](https://cdn.sparkfun.com/assets/learn_tutorials/5/4/6/hx711F_EN.pdf)
