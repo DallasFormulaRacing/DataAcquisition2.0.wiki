@@ -23,6 +23,7 @@ Load Cell vs Strain Gauges
 
 Examples
 * https://github.com/sparkfun/HX711-Load-Cell-Amplifier/tree/master
+* https://www.aranacorp.com/en/force-measurement-with-arduino-and-the-hx711-module/amp/
 
 ## Plan
 * Starting with linear strain gauges for the tire rods
