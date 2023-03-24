@@ -8,6 +8,7 @@
 * [More stuff](https://www.iqsdirectory.com/articles/load-cell/strain-gauge.html)
 * [Basics](https://www.hbm.com/en/6896/strain-measurement-basics/)
 * [Knowledge Base](https://www.hbm.com/en/3164/tips-tricks-measurement-tasks/?product_type_no=Tips%20&%20Tricks:%20Knowledge%20Bases%20For%20Your%20Measurement%20Tasks)
+* [Bridge Configurations](https://www.hbm.com/en/7163/wheatstone-bridge-circuit/)
 
 Load Cell vs Strain Gauges
 * https://learn.sparkfun.com/tutorials/getting-started-with-load-cells/all
