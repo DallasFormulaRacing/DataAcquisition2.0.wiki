@@ -1,6 +1,6 @@
 [Product Link](https://www.seeedstudio.com/Grove-ADC-for-Load-Cell-HX711-p-4361.html?utm_source=blog&utm_medium=blog)
 
-[HX711 IC Datasheet](https://www.digikey.com/htmldatasheets/production/1836471/0/0/1/hx711.html#:~:text=technology%2C%20HX711%20is%20a%20precision,directly%20with%20a%20bridge%20sensor.)
+[HX711 IC Datasheet](https://cdn.sparkfun.com/assets/learn_tutorials/5/4/6/hx711F_EN.pdf)
 
 
 
@@ -8,3 +8,13 @@
 * [More stuff](https://www.iqsdirectory.com/articles/load-cell/strain-gauge.html)
 * [Basics](https://www.hbm.com/en/6896/strain-measurement-basics/)
 * [Knowledge Base](https://www.hbm.com/en/3164/tips-tricks-measurement-tasks/?product_type_no=Tips%20&%20Tricks:%20Knowledge%20Bases%20For%20Your%20Measurement%20Tasks)
+
+Load Cell vs Strain Gauges
+* https://learn.sparkfun.com/tutorials/getting-started-with-load-cells/all
+* https://www.800loadcel.com/load-cell-and-strain-gauge-basics.html
+
+
+[Library](https://github.com/bogde/HX711)
+
+Examples
+* https://github.com/sparkfun/HX711-Load-Cell-Amplifier/tree/master
