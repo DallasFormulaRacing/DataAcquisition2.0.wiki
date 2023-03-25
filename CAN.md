@@ -1,1 +1,11 @@
-TODO
+
+* [Timing Calculations](http://www.bittiming.can-wiki.info/)
+* [PE3 CAN addresses and format](https://pe-ltd.com/assets/AN400_CAN_Protocol_C.pdf)
+* [Mbed's CAN API](https://os.mbed.com/docs/mbed-os/v6.16/apis/other-driver-apis.html)
+
+## Examples
+* Basic [Mbed & CubeIDE Example](https://matthewtran.dev/2020/01/setting-up-the-can-bus-on-stm32/)
+* Example of [Frame Field Population & Loopback Mode Testing](https://controllerstech.com/can-protocol-in-stm32/)
+* [Mbed Article](https://os.mbed.com/users/WiredHome/notebook/can---getting-started/)
+* [Mbed Forum](https://os.mbed.com/questions/82558/CAN-example-on-LP1768/)
+* [Two STMs](https://os.mbed.com/users/hudakz/code/CAN_Hello/)
