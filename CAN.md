@@ -9,3 +9,8 @@
 * [Mbed Article](https://os.mbed.com/users/WiredHome/notebook/can---getting-started/)
 * [Mbed Forum](https://os.mbed.com/questions/82558/CAN-example-on-LP1768/)
 * [Two STMs](https://os.mbed.com/users/hudakz/code/CAN_Hello/)
+
+## Potential Libraries
+* [Modified NoMutex](https://github.com/pilotak/NoMutexCAN)
+  * [Issues with Mutex implementation](https://os.mbed.com/questions/78159/CAN-Example-dosent-work-with-MBED-OS/)
+  * [Printing](https://os.mbed.com/questions/87386/Facing-issue-in-canreadCANMessage-msg/)
