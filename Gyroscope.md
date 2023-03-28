@@ -1,1 +1,65 @@
-TODO
+TODO: create a functioning gyroscope to measure angular velocity  in yaw, pitch, and roll
+
+# **Details**
+
+* Hardware: L3GD20H ( part of the Adafruit 9 DOF IMU breakout board)
+* capable of sensing rotations between around -280 to 280 DPS 
+
+# **Resources and Calculations**
+
+If you are too lazy to read here is the list of the main resources used in addition to resources used for researching gyroscope
+* https://github.com/adafruit/Adafruit_L3GD20/blob/master/Adafruit_L3GD20.cpp
+* https://www.pololu.com/file/0J731/L3GD20H.pdf
+* https://studylibfr.com/doc/10064916/lab-3---gyro-and-acc-lab--1-
+* https://electronics.stackexchange.com/questions/205658/converting-raw-gyro-l3gd20h-values-into-angles
+
+
+
+in order to obtain readable data from the gyroscope the raw data needs to be converted to DPS. The equation below demonstrates the conversion to DPS (the picture was from Adafruit's L3GD20 library from here https://github.com/adafruit/Adafruit_L3GD20/blob/master/Adafruit_L3GD20.cpp
+)
+
+ <img width="371" alt="Screenshot 2023-03-28 172552" src="https://user-images.githubusercontent.com/113472670/228380719-cd250553-ed9b-4f29-b184-fad9198a9ec7.png">
+
+the sensitivity that the library used depends on the selected DPS and can be found in the L3GD20H datasheet. The picture below shows the available sensitivities. ( link for the site: https://www.pololu.com/file/0J731/L3GD20H.pdf)
+
+<img width="583" alt="sensitivities " src="https://user-images.githubusercontent.com/113472670/228383612-4448deae-5232-4945-a3c2-04bb7edb5c80.png">
+
+**_Note that sensitivity is in mDPS/digit so you need to convert it to DPS/digit by multiplying by 10^-3_**
+
+# **Remarks**
+**code execution**
+
+This first remark isn't very important but I think it might be worth mentioning. generally, a whole iteration of the code will typically take around a few microseconds to fully iterate(specifically for the gyroscope code) . Normally this would be fine, however, each iteration of code needs data from the gyroscope to function properly. This is where to problem occurs, the default ODR for the gyroscope is around 100hz. Meaning that it has a period of around 10ms (1/100). this is found by looking in the L3GD20H datasheet
+
+
+The register that keeps track of the ODR is seen below
+
+<img width="660" alt="data" src="https://user-images.githubusercontent.com/113472670/228386811-fb210f76-0485-4b02-908b-35cdf88dbd02.png">
+
+
+
+The table that describes the different combinations of ODR can also be seen below
+
+<img width="598" alt="table" src="https://user-images.githubusercontent.com/113472670/228386959-7829aa27-77d7-44ec-a3ec-31108f370d39.png">
+
+**_Note that LOW_ODR is disabled by default so you don't have to worry about that value_**
+
+ Now when looking at all the default values for CTRL1( where ODR is changed)
+
+
+
+
+
+
+<img width="557" alt="default" src="https://user-images.githubusercontent.com/113472670/228387693-c33a1ceb-192b-4fa0-a7dd-c37146e3f2a6.png">
+
+
+looking at the default register value table and comparing it to the ODR table you can see that the default ODR is 100 Hz with a cutoff frequency of 12.5 Hz. my main concern is that the code is utilizing uncessary resources since it will iterate a whole loop significantly faster than the gyroscope can refresh its data. The problem wouldn't affect the results/data from the gyroscope but with some modification to the code we could potentially reduce the number of resources this code needs.
+
+**Hardware Interrupt**
+
+This remark is more like a solution to my previous remark. The L3GD20H comes with two interrupts a programmable interrupt(INT1) and a data ready/fifo interrupt (INT2). Either of these interrupts could be used to eliminate unnecessary iteration of the code. 
+
+**Saturation and inconsistencies**
+
+When looking at the data sheets, the L3GD20H has a Full Scale of 245 DPS which is unusual since most gyroscopes are typically in 250 DPS. In addition to being at an odd DPS, the L3GD20H datasheet gives the same sensitivity of 8.75 mDPS/digit for the full scale. This sensitivity is typically used for 250 DPS like the Adafruit L3GD20 library( note that the L3GD20 uses 250 DPS while the L3GD20H uses 245 DPS). This is confusing since 245 DPS is not the same as 250 DPS so it's kind of weird that the datasheet uses the same sensitivity used for a full scale of 250 DPS. Leading to my remark, when I max out the gyroscope, it maxes out at around 280 in both directions. Whereas the max value should be at around 245. I'm unsure if the provided sensitivity is off enough that it's making my max DPS 280 or if saturation is occurring or something else entirely. I haven't fully looked into this inconsistency, so this could be something to look into in the future. Luckily, when we did the testing for the gyroscope( basically comparing it with another gyroscope) the data was similar so the gyroscope is at least somewhat precise.
