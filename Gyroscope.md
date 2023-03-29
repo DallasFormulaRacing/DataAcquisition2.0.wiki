@@ -4,6 +4,7 @@ TODO: create a functioning gyroscope to measure angular velocity  in yaw, pitch,
 
 * Hardware: L3GD20H ( part of the Adafruit 9 DOF IMU breakout board)
 * capable of sensing rotations between around -280 to 280 DPS 
+* can take both 3.3V or 5V input voltage
 
 # **Resources and Calculations**
 
