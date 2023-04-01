@@ -1,6 +1,7 @@
 [🏁 Home](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki)
 
 **Hardware Design**
+- [Brute Forced PCB Base](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Brute-Forced-PCB-Base)
 - [Storage](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Storage)
 - [Linear Potentiometers](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Linear-Potentiometers)
 - [Air Pressure](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Air-Pressure)
