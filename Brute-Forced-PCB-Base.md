@@ -1,5 +1,5 @@
 
-<img src="https://github.com/DallasFormulaRacing/DataAcquisition2.0/blob/develop/Images/HighLevelDiagram_BruteForcedDAQ.png?raw=true" width="1500">
+<img src="https://github.com/DallasFormulaRacing/DataAcquisition2.0/blob/develop/Images/HighLevelDiagram_BruteForcedDAQ.svg?raw=true" width="1000">
 
 ## STM32 NUCLEO-F429ZI (144 pin)
 * CAN Bus via `CAN1` Peripheral
