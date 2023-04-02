@@ -10,7 +10,7 @@
   * MOSI = PB5
   * MISO = PB4
   * SCK  = PB3
-  * CS   = PA40
+  * CS   = PA4
 
 * Motion Sensor via `I2C_1` Peripheral
   * SCL = PB8
