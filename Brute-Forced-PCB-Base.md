@@ -51,5 +51,5 @@
 
 
 ## PCB Connectors
-* Strain gauges & Linpots may need dedicated connectors (these will get power/ground from stm)
+* Linpots may need dedicated connectors (these will get power/ground from stm)
 * For ECU (must receive power & ground for the other sensors)
