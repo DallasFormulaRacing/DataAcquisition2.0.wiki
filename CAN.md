@@ -4,6 +4,7 @@
 * [PE3 CAN addresses and format](https://pe-ltd.com/assets/AN400_CAN_Protocol_C.pdf)
 * [Mbed's CAN API](https://os.mbed.com/docs/mbed-os/v6.16/apis/other-driver-apis.html)
 * [Building the Circuit with the MCP2551 IC](http://www.learningaboutelectronics.com/Articles/MCP2551-CAN-transceiver-circuit.php)
+* [SOIC to DIP soldering package](https://learn.sparkfun.com/tutorials/8-pin-soic-to-dip-adapter-hookup-guide/all)
 
 ## Examples
 * Basic [Mbed & CubeIDE Example](https://matthewtran.dev/2020/01/setting-up-the-can-bus-on-stm32/)
