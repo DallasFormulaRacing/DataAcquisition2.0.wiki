@@ -1,5 +1,6 @@
 
 * [Timing Calculations](http://www.bittiming.can-wiki.info/)
+* [Baud Rate Calculator](https://www.seeedstudio.com/blog/2020/06/05/mcp2515-can-bus-arduino-tutorial-getting-started-interfacing-applications/)
 * [PE3 CAN addresses and format](https://pe-ltd.com/assets/AN400_CAN_Protocol_C.pdf)
 * [Mbed's CAN API](https://os.mbed.com/docs/mbed-os/v6.16/apis/other-driver-apis.html)
 
