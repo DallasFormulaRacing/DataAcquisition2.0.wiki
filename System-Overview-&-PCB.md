@@ -1,7 +1,8 @@
-
+## 2023 — Brute Forced Prototype
+### High-Level System Diagram
 <img src="https://github.com/DallasFormulaRacing/DataAcquisition2.0/blob/develop/Images/HighLevelDiagram_BruteForcedDAQ.svg?raw=true" width="1000">
 
-## STM32 NUCLEO-F429ZI (144 pin)
+### STM32 NUCLEO-F429ZI Pinmap
 * CAN Bus via `CAN1` Peripheral
   * CAN1_RX = PD0
   * CAN1_TX = PD1
@@ -29,7 +30,7 @@
   * CS   = PB12
 
 
-## Teensy 4.1
+### Teensy 4.1 Pinmap
 * Communication with STM original SPI Peripheral
   * MOSI = 11
   * MISO = 12
@@ -50,6 +51,6 @@
   * 5 & 6
 
 
-## PCB Connectors
+### PCB Connectors
 * Linpots may need dedicated connectors (these will get power/ground from stm)
 * For ECU (must receive power & ground for the other sensors)
