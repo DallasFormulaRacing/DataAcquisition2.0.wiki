@@ -2,7 +2,7 @@
 
 **Hardware Design**
 - [System Overview & PCB](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/System-Overview-&-PCB)
-- [Storage](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Storage)
+- [Data Logging Storage](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Data-Logging-Storage)
 - [Suspension Potentiometers](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Suspension-Potentiometers)
 - [Air Pressure](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Air-Pressure)
 - [Accelerometer](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Accelerometer)
