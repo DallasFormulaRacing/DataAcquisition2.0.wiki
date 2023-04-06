@@ -2,11 +2,11 @@
 [![SLS 1322-3 Product Link](https://github.com/DallasFormulaRacing/DataAcquisition2.0/blob/develop/Images/LinPots/SLS1300_product_pic.jpg?raw=true)](https://www.activesensors.com/products/linear-position-sensors/general-purpose-linear-potentiometers)
 
 
-* **Use Case**: Measuring the displacement of the shock & displacement travel
+* **Use Case**: Reading the displacement to measure measure the suspension travel and shock absorption.
 * **Stakeholder**: Suspension lead
 
 ### Details
-* **Model**: [SLS 1322-3](https://www.activesensors.com/products/linear-position-sensors/general-purpose-linear-potentiometers)
+* **Model**: [SLS 1322-3](https://www.activesensors.com/products/linear-position-sensors/general-purpose-linear-potentiometers) Linear Potentiometers
   * **Retracted Mounting Distance Range**: 125 mm to 450mm
   * **Linear Function of Kilo-Ohm to Distance**: 25 kOhm + 100
   * Increases by 1 kilo-Ohm every 25 mm
