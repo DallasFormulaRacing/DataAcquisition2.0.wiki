@@ -9,7 +9,7 @@
 - [Gyroscope](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Gyroscope)
 - [Magnetometer](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Magnetometer)
 - [GPS](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/GPS)
-- [Strain Gauges](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Strain-Gauges)
+- [Tie Rod Load Sensors](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tie-Rod-Load-Sensors)
 - [Tire Temps](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tire-Temps)
 - [CAN](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/CAN)
 
