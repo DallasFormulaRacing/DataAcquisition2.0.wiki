@@ -3,7 +3,7 @@
 **Hardware Design**
 - [Brute Forced PCB Base](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Brute-Forced-PCB-Base)
 - [Storage](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Storage)
-- [Linear Potentiometers](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Linear-Potentiometers)
+- [Suspension Potentiometers](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Suspension-Potentiometers)
 - [Air Pressure](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Air-Pressure)
 - [Accelerometer](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Accelerometer)
 - [Gyroscope](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Gyroscope)
