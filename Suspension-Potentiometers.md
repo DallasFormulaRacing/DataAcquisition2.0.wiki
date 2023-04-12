@@ -20,7 +20,7 @@
 
 |     Sensor    |      MCU      |
 | ------------- | ------------- |
-|      VCC      |   3.3V or 5V  |
+|      VCC      |      3.3V     |
 |      GND      |      GND      |
 |     Signal    | Analog Input  |
 
