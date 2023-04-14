@@ -27,5 +27,16 @@ Examples
 
 ## Plan
 * Starting with linear strain gauges for the tire rods
-* Poisson bridge for the axial column
 * Calculate epsilon, the strain
+
+## Theory of Operation
+* Constant values for metal:
+  * Gauge Factor is usually 2
+  * Poisson Ratio is usually 0.3
+
+
+## Linear Strain Gauges for Tie Rods
+todo
+
+# Full Poisson Bridge for Axial Column
+todo
