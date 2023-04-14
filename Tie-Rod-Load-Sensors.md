@@ -30,7 +30,7 @@ Examples
 * Calculate epsilon, the strain
 
 ## Theory of Operation
-* Constant values for metal:
+* [Constant values for metal](https://theinstrumentguru.com/gauge-factor/):
   * Gauge Factor is usually 2
   * Poisson Ratio is usually 0.3
 
@@ -38,5 +38,5 @@ Examples
 ## Linear Strain Gauges for Tie Rods
 todo
 
-# Full Poisson Bridge for Axial Column
+## Full Poisson Bridge for Axial Column
 todo
