@@ -15,6 +15,7 @@
 * Voltage divider function based on `V_tot` = `I` * `R_tot`
   * Where `R_tot`= 14 kOhm(or measured total R)
   * The voltage divider voltage will be `V_tot` - `V_right` = `V_left`
+* The signal runs on 3-4 Hz
 
 ### Pinout
 
