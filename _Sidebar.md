@@ -5,9 +5,10 @@
 - [Data Logging Storage](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Data-Logging-Storage)
 - [Suspension Potentiometers](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Suspension-Potentiometers)
 - [Air Pressure Tapping](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Air-Pressure-Tapping)
-- [Accelerometer](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Accelerometer)
-- [Gyroscope](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Gyroscope)
-- [Magnetometer](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Magnetometer)
+- IMU & Motion
+  - [Accelerometer](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Accelerometer)
+  - [Gyroscope](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Gyroscope)
+  - [Magnetometer](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Magnetometer)
 - [GPS](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/GPS)
 - [Tie Rod Load Sensors](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tie-Rod-Load-Sensors)
 - [Tire Temps](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tire-Temps)
