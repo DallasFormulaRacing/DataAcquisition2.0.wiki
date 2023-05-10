@@ -40,6 +40,7 @@ Note: To familiarize with the [lines of STM32 microcontrollers](https://www.yout
 ### Git — Local Repo
 * [Intro](https://www.youtube.com/watch?v=mJ-qvsxPHpY&ab_channel=NickWhite)
 * [Local Workflow](https://www.youtube.com/watch?v=3a2x1iJFJWc&ab_channel=Udacity)
+* [Branching Strategy](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 * Download & run the [installer](https://git-scm.com/downloads)
   * Accept all defaults
   * You will be given the following choices:
