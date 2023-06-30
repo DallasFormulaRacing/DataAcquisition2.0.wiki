@@ -13,6 +13,7 @@
 - [Tie Rod Load Sensors](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tie-Rod-Load-Sensors)
 - [Tire Temps](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tire-Temps)
 - [CAN](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/CAN)
+- [New Radiator-Related Sensors](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/New-Radiator-Related-Sensors)
 
 
 **Firmware Design**
