@@ -10,7 +10,7 @@
   - [Gyroscope](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Gyroscope)
   - [Magnetometer](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Magnetometer)
 - [GPS](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/GPS)
-- [Tie Rod Load Sensors](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tie-Rod-Load-Sensors)
+- [Tie Rod Load & Steering Column Torque Sensors](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tie-Rod-Load-&-Steering-Column-Torque-Sensors)
 - [Tire Temps](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tire-Temps)
 - [CAN](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/CAN)
 - [New Radiator-Related Sensors](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/New-Radiator-Related-Sensors)
