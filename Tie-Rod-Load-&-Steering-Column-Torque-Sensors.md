@@ -36,10 +36,10 @@ Examples
 
 
 ## Linear Strain Gauges for Tie Rods
-todo
+todo later
 
-## Full Poisson Bridge for Axial Column
-todo
+## Full Poisson Bridge for Axial Steering Column
+* Using Shear gauges
 
 ## Future Consideration
 * Initial voltage balancing/nulling circuit: http://elektron.pol.lublin.pl/elekp/ap_notes/ni_an078_strain_gauge_meas.pdf
