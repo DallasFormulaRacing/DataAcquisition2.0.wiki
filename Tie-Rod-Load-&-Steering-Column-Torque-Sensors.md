@@ -7,6 +7,9 @@ Steering Team's research: `Box > 05 folder> Engineering > Steering > Projects > 
 * Each element has two strain gauges
   * One is axial
   * One is lateral
+*strain gauge model numbers are 
+  *MMF405199
+  *MMF404956
 
 [Library](https://github.com/bogde/HX711)
 
