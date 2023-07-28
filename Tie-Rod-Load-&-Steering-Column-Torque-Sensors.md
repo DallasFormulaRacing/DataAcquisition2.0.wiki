@@ -13,17 +13,41 @@ Steering Team's research: `Box > 05 folder> Engineering > Steering > Projects > 
 
 [Library](https://github.com/bogde/HX711)
 
-### hx711
+### hx711 breakdown
 
 The hx711 is an amp and ADC combo specifically designed for load cells and strain gauges. The specific board used and the pinouts of that board can be seen below.
 
 <img width="644" alt="hx711" src="https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/113472670/08a6f68e-237a-444e-b7d6-d147ce89a728">
 
 The specifications of the board can be seen below:
-| First Header  | Second Header |
+| specs | description|
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| rated voltage | 2.6V - 5.5V   |
+| sample rate   | 10sps or 80sps|
+|working current| 1.5mA         |
+| gain          |  32/64/128    |
+| ADC resolution|  24 bits      |
+
+The hx711 returns a 24-bit ADC value ( basically change in voltage is mapped between 0 to 2<sup>24</sup> -1 This value is passed onto a microcontroller using a communication protocol that is documented on the data sheet of the hx711 but it looks something like this
+
+<img width="973" alt="timing " src="https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/113472670/7b99650d-6537-4afa-9234-cb25c69995d8">
+
+To convert this number back into an analog voltage difference you first need to calculate the voltage step size of the ADC which is the voltage reference/ 2<sup>ADC bit res</sup>. In this case, the voltage reference is just the voltage used in the Wheatstone bridge. from here you multiply this with the 24-bit ADC mapped value to get voltage.
+
+
+
+### strain gauges breakdown
+obtained by micro-measurements 
+Currently, we have two different models
+MMF404956( shear/torsional)
+
+![CEA-06-187UV-350](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/113472670/38ff5d86-2827-4901-9901-1b4bb6c1992b)
+
+and MMF405199 (tee rosette)
+**put a picture here for some reason I can't find one :(**
+
+
+**Note:** Unlike normal strain gauges, these strain gauges come in pairs. This means that you would only need two strain gauges to make a full bridge configuration and 1 to make a half-bridge (it may be possible to make a quarter bridge but you would need to mess with the strain gauges). Micro-measurements call them rosettes despite rosettes usually being in pairs of three and tend to be in different configurations (they got weird names idk). In relation to Wheatstone bridge configurations, each strain gauge rosette would take the place of two resistors in a bridge configuration.
 
 
 ## Articles
@@ -73,4 +97,5 @@ Regardless of which configuration you go with, the equation to calculate strain 
 
 
 ## Future Consideration
+* hx711 sample rate is hard-wired to 10hz desoldering rate pin from GND and shorting it to Vcc could improve sample rate to 80hz.
 * Initial voltage balancing/nulling circuit: http://elektron.pol.lublin.pl/elekp/ap_notes/ni_an078_strain_gauge_meas.pdf> 
