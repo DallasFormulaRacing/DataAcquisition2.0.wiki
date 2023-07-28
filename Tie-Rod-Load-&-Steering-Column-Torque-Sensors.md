@@ -13,6 +13,19 @@ Steering Team's research: `Box > 05 folder> Engineering > Steering > Projects > 
 
 [Library](https://github.com/bogde/HX711)
 
+### hx711
+
+The hx711 is an amp and ADC combo specifically designed for load cells and strain gauges. The specific board used and the pinouts of that board can be seen below.
+
+<img width="644" alt="hx711" src="https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/113472670/08a6f68e-237a-444e-b7d6-d147ce89a728">
+
+The specifications of the board can be seen below:
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+
 ## Articles
 * [Fundamentals](https://www.hbm.com/en/7074/strain-gauge-fundamentals/)
 * [More stuff](https://www.iqsdirectory.com/articles/load-cell/strain-gauge.html)
@@ -42,7 +55,22 @@ Examples
 todo later
 
 ## Full Poisson Bridge for Axial Steering Column
-* Using Shear gauges
+strain gauges are in a Shear gauge/torsional gauge configuration.
+Some configurations are 
+
+**1.** This configuration is typical configuration to measure torsional strain
+# 
+<img width="524" alt="torsion1" src="https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/113472670/bf37731e-4caa-47f7-bf5a-2b31a6b0ca77">
+
+**2.** This configuration is used when there is a limited amount of space to place the strain gauges
+
+<img width="475" alt="limited space torsion" src="https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/113472670/21de8d3d-0a26-448d-8a78-41b540ab0616">
+
+**3.** This is another configuration that can be used if you have a limited amount of space to place the strain gauges.
+<img width="525" alt="torsion 2 " src="https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/113472670/f792fe34-154c-4aba-a218-78bb04eca707">
+
+Regardless of which configuration you go with, the equation to calculate strain is the same. However, one important note is that strain gauges measure the stain in relation to where to strain gauges themselves are located. This means that despite all these three configurations having the same equation the potential reading can be different(i.e you have a non-uniform torsional load on the beam/bar). 
+
 
 ## Future Consideration
-* Initial voltage balancing/nulling circuit: http://elektron.pol.lublin.pl/elekp/ap_notes/ni_an078_strain_gauge_meas.pdf
+* Initial voltage balancing/nulling circuit: http://elektron.pol.lublin.pl/elekp/ap_notes/ni_an078_strain_gauge_meas.pdf> 
