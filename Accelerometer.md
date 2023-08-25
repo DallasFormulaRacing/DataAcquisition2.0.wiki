@@ -16,7 +16,6 @@ int main() {
         = std::make_unique<adapter::Accelerometer_LSM303DLHC>(I2C_SDA, I2C_SCL);
 
     accelerometer->init();
-    std::cout << "===========New Test===========" << std::endl;
 
     while (true) {
         accelerometer->ComputeAcceleration();
