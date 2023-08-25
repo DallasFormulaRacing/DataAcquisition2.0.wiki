@@ -9,8 +9,10 @@
 */
 
 ### Implementation
-* SPI communication is already handled underneath Mbed's [SDBlockDevice](https://os.mbed.com/docs/mbed-os/v6.16/apis/sdblockdevice.html)
-* Minimum file operations is handled by Mbed's [FATFileSystem](https://os.mbed.com/docs/mbed-os/v6.16/apis/fatfilesystem.html), in tandem with the `SdBlockDevice`
+* Adafruit's [guide](https://learn.adafruit.com/adafruit-microsd-spi-sdio/pinouts) details how to connect to the breakout board through either SPI or SDIO. Here, we are using SPI.
+* Mbed
+  * SPI communication is already handled underneath the [SDBlockDevice](https://os.mbed.com/docs/mbed-os/v6.16/apis/sdblockdevice.html)
+  * Minimum file operations is handled by the [FATFileSystem](https://os.mbed.com/docs/mbed-os/v6.16/apis/fatfilesystem.html), in tandem with the `SdBlockDevice`
 [![Adafruit SDIO breakout board product link](https://github.com/DallasFormulaRacing/DataAcquisition2.0/blob/develop/Images/Adafruit_SDIO_BreakoutBoard.jpeg?raw=true)](https://www.adafruit.com/product/4682)
 
 ### Example
