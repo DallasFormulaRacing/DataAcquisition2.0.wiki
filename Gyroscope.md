@@ -64,3 +64,29 @@ This remark is more like a solution to my previous remark. The L3GD20H comes wit
 **Saturation and inconsistencies**
 
 When looking at the data sheets, the L3GD20H has a Full Scale of 245 DPS which is unusual since most gyroscopes are typically in 250 DPS. In addition to being at an odd DPS, the L3GD20H datasheet gives the same sensitivity of 8.75 mDPS/digit for the full scale. This sensitivity is typically used for 250 DPS like the Adafruit L3GD20 library( note that the L3GD20 uses 250 DPS while the L3GD20H uses 245 DPS). This is confusing since 245 DPS is not the same as 250 DPS so it's kind of weird that the datasheet uses the same sensitivity used for a full scale of 250 DPS. Leading to my remark, when I max out the gyroscope, it maxes out at around 280 in both directions. Whereas the max value should be at around 245. I'm unsure if the provided sensitivity is off enough that it's making my max DPS 280 or if saturation is occurring or something else entirely. I haven't fully looked into this inconsistency, so this could be something to look into in the future. Luckily, when we did the testing for the gyroscope( basically comparing it with another gyroscope) the data was similar so the gyroscope is at least somewhat precise.
+
+# Example
+```C++
+#include "mbed.h"
+#include <cstdio>
+
+#include "Adapter/Gyroscope/gyroscope_l3gd20h.hpp"
+
+std::unique_ptr<adapter::IGyroscope> gyro = std::make_unique<adapter::Gyroscope_L3GD20H>(I2C_SDA,I2C_SCL);
+
+int main(){
+    short* degrees_per_second;
+    float* radians_per_second;
+    
+    while (true) {
+        gyro->ComputeAngularVelocity();
+        degrees_per_second = gyro->GetDegreesPerSecond();
+        radians_per_second = gyro->GetRadiansPerSecond();
+   
+        printf("Degrees Per Second: X = %d, Y = %d, Z = %d", degrees_per_second[0], degrees_per_second[1], degrees_per_second[2]);
+        printf("   ");
+        printf("Radians per second =  X = %f, Y = %f, Z = %f  \n", radians_per_second[0],radians_per_second[1], radians_per_second[2]);
+        printf( "It's Gyroin Time =( \n");
+    }             
+}
+```
