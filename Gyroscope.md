@@ -67,16 +67,17 @@ When looking at the data sheets, the L3GD20H has a Full Scale of 245 DPS which i
 
 # Example
 ```C++
+#include <iostream>
 #include "mbed.h"
-#include <cstdio>
-
-#include "Adapter/Gyroscope/gyroscope_l3gd20h.hpp"
-
-std::unique_ptr<adapter::IGyroscope> gyro = std::make_unique<adapter::Gyroscope_L3GD20H>(I2C_SDA,I2C_SCL);
+#include "../igyroscope.hpp"
+#include "../gyroscope_l3gd20h.hpp"
 
 int main(){
     short* degrees_per_second;
     float* radians_per_second;
+
+    std::unique_ptr<adapter::IGyroscope> gyro
+        = std::make_unique<adapter::Gyroscope_L3GD20H>(I2C_SDA,I2C_SCL);
     
     while (true) {
         gyro->ComputeAngularVelocity();
