@@ -2,6 +2,17 @@
 
 **Hardware Design**
 - [System Overview & PCB](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/System-Overview-&-PCB)
+
+**Firmware Design**
+- [Tech Stack](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tech-Stack)
+- [Architecture Overview](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Architecture-Overview)
+- [File Structure](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/file-structure)
+- [State Machine](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/State-Machine)
+- [RTOS](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/RTOS)
+- [Interrupt Timers & Callback Functions](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Interrupt-Timers-&-Callback-Functions)
+- [Sync & Async Components](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Sync-&-Async-Components)
+
+**Components**
 - [Data Logging Storage](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Data-Logging-Storage)
 - [Suspension Potentiometers](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Suspension-Potentiometers)
 - [Air Pressure Tapping](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Air-Pressure-Tapping)
@@ -14,16 +25,6 @@
 - [Tire Temps](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tire-Temps)
 - [CAN](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/CAN)
 - [New Radiator-Related Sensors](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/New-Radiator-Related-Sensors)
-
-
-**Firmware Design**
-- [Tech Stack](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tech-Stack)
-- [Architecture Overview](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Architecture-Overview)
-- [File Structure](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/file-structure)
-- [State Machine](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/State-Machine)
-- [RTOS](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/RTOS)
-- [Interrupt Timers & Callback Functions](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Interrupt-Timers-&-Callback-Functions)
-- [Sync & Async Components](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Sync-&-Async-Components)
 
 
 **Tools**
