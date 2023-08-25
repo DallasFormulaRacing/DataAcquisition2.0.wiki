@@ -33,6 +33,7 @@
 #include <iostream>
 #include <memory>
 #include "mbed.h"
+#include "../ilinear_potentiometer.hpp"
 #include "../linear_potentiometer_sls1322.hpp"
 
 int main() {
