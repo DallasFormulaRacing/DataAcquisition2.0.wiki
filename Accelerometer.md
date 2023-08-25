@@ -8,6 +8,7 @@ HARDWARE:L3GD20H
 #include <iostream>
 #include <memory>
 #include "mbed.h"
+#include "../iaccelerometer.hpp"
 #include "../accelerometer_lsm303dlhc.hpp"
 
 int main() {
