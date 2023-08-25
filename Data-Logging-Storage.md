@@ -24,11 +24,7 @@ int main() {
     uint8_t status = 0;
 
     std::unique_ptr<application::IDataLogger> data_logger
-        = std::make_unique<application::SdDataLogger>(
-                PA_7,
-                PA_6,
-                PA_5,
-                PB_6);
+        = std::make_unique<application::SdDataLogger>(PA_7, PA_6, PA_5, PB_6);
 
     // Create a unique file name
     uint8_t file_name_status = 0;
@@ -52,6 +48,6 @@ int main() {
 
     // Log the data
     sprintf(write_buffer_, "%f,%f\n", linpot1_data, linpot2_data);
-    status_ = data_logger->FileWrite(write_buffer_);
+    status = data_logger->FileWrite(write_buffer);
 }
 ```
