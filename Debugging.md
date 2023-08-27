@@ -1,3 +1,12 @@
+## LibUSB not detected by OpenOCD in in Mbed Studio
+* Follow the instructions for in this [LibUSB Installation](https://technical.swissmicros.com/doc/libusb_install/libusb_install.html) article
+* Ignore the step about initiating the board into bootloader mode
+* In the _Select USB Device_ section, select _ST-Link Debug Interface_
+* This will install the drivers for your debugger in such a way that Mbed can find it
+
+
+## Debugging disabled by default in Mbed Studio
+
 To enable line-by-line debugging, do the following:
 * Navigate to `DAQ_System/mbed-os/tools/profiles/debug.json`
 * Under `ARMC6.common`, you will see the line: `"-c", "--target=arm-arm-none-eabi", "-mthumb", "-g", "-O1"`
