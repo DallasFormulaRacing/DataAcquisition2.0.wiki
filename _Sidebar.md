@@ -42,7 +42,3 @@
 
 **Miscellaneous**
 - [HAL Location in Mbed File Directory](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/HAL-Location-in-Mbed-File-Directory)
-
-
-**Outdated**
-- [Minimal Implementations](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Minimal-Implementations)
