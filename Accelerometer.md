@@ -32,3 +32,4 @@ int main() {
     }
 }
 ```
+[Digital Sensor Integration Process.docx](https://github.com/DallasFormulaRacing/DataAcquisition2.0/files/12552323/Digital.Sensor.Integration.Process.docx)
