@@ -1,9 +1,19 @@
-TODO
+## Calibration
+### Digitally Representing 1G
+* Averaged the magnitude of the sensor output for a period where it was not touched to find a correcting factor that would theoretically translate to 1.0G. After the program ran for several minutes, the average value for 1.0G was 1024. 
+* Then, a function was implemented to correct the raw output, dividing the raw output by 1024 to convert to our desired units.======
+* This solution was by comparing the data read by the accelerometer to the data read from an iPhone accelerometer
 
-HARDWARE:L3GD20H
+### Addressing Drift
+  * Testing the sensor another day for drift, we found that the average output that day was less than when we first started testing than after running the accelerometer for a few minutes. 
+  * The correction value could change due to unknown external and internal conditions, it was decided that the sensor would need to be recalibrated during start-up and after running for certain periods of time. 
+  * The calibration function was created by taking the idea that an average of data taken for 100 loops while the sensor was restarted could be used as a correction value. If the minimum and maximum values of those samples had a deviation above 0.1G then the data would be thrown out on the assumption that the accelerometer is moving, and the calculated gravitational correction factor is incorrect. The calculated factor will then be thrown out and a predetermined default value will be used.=======
+ 
+* This value would then be divided from the raw data as a conversion factor to G-force.============
 
 
-### Example
+
+## Example
 ```c++
 #include <iostream>
 #include <memory>
@@ -32,4 +42,3 @@ int main() {
     }
 }
 ```
-[Digital Sensor Integration Process.docx](https://github.com/DallasFormulaRacing/DataAcquisition2.0/files/12552323/Digital.Sensor.Integration.Process.docx)
