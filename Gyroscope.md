@@ -1,3 +1,12 @@
+# 2023 Implementation
+
+<img src="https://github.com/DallasFormulaRacing/DataAcquisition2.0/blob/develop/Images/Gyroscope/LSM303DLHC_product_pic.jpg?raw=true" width="400">
+
+### Details
+* Breakout board provided by Adafruit
+* [L3GD20H Product Link](https://www.adafruit.com/product/1714)
+* [Sensor Datasheet](https://www.mouser.com/datasheet/2/389/l3gd20h-1849163.pdf)
+
 TODO: create a functioning gyroscope to measure angular velocity  in yaw, pitch, and roll
 
 # **Details**
