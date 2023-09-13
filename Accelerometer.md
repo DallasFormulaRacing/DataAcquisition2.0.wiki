@@ -1,3 +1,12 @@
+# 2023 Implementation
+
+<img src="https://github.com/DallasFormulaRacing/DataAcquisition2.0/blob/develop/Images/Accelerometer/LSM303DLHC_product_pic.jpg?raw=true" width="400">
+
+### Details
+* Breakout board provided by Adafruit
+* [LSM303DLHC Product Link](https://www.adafruit.com/product/1714)
+* [Sensor Datasheet](https://cdn-shop.adafruit.com/datasheets/LSM303DLHC.PDF)
+
 ## Calibration
 ### Digitally Representing 1G
 * Averaged the magnitude of the sensor output for a period where it was not touched to find a correcting factor that would theoretically translate to 1.0G. After the program ran for several minutes, the average value for 1.0G was 1024. 
