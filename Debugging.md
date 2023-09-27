@@ -1,4 +1,4 @@
-## error in initializing st link device. Reason: st-link dll error
+## Error in initializing st link device. Reason: st-link dll error
 * Download stm32 Cube Programmer
 * On the ST-LINK configuration area:
   * Click the refresh button for the Serial Number field
