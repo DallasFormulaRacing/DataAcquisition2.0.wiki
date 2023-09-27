@@ -1,3 +1,12 @@
+## error in initializing st link device. Reason: st-link dll error
+* Download stm32 Cube Programmer
+* On the ST-LINK configuration area:
+  * Click the refresh button for the Serial Number field
+  * Mode: Under reset
+  * Reset mode: Core reset
+* Click Firmware Upgrade
+* A pop-up window will appear to upgrade ST-Link on your dev board — go ahead and upgrade. This will be successful after the red & green debugging lights are done flashing
+
 ## LibUSB not detected by OpenOCD in in Mbed Studio
 * Follow the instructions for in this [LibUSB Installation](https://technical.swissmicros.com/doc/libusb_install/libusb_install.html) article
 * Ignore the step about initiating the board into bootloader mode
