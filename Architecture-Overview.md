@@ -18,65 +18,9 @@
 * **Platform-dependent** code in respect to the microcontroller board or microprocessor (although, ST's HAL & ARM's Mbed libraries should take care of most of this)
 
 ```mermaid
-
-classDiagram
-    namespace application{
-        class DAQ{
-            bool file_is_open
-            char file_name_[16]
-            char write_buffer
-            uint8_t status
-            void Init()
-            void Read()
-            void Write(float tiemstamp, bool data_logging_enable)
-        }
-        class IDataLogger{
-            <<interface>>
-            char write_buffer_;
-
-            uint8_t Mount(BlockDevice*)*
-            uint8_t Unmount()*
-            uint8_t FileOpen(char*)*
-            uint8_t FileClose()*
-            uint8_t FileWrite(cost char*)*
-        }
-        class SdDataLogger{
-            char write_buffer_;
-
-            uint8_t Mount(BlockDevice*)
-            uint8_t Unmount()
-            uint8_t FileOpen(char*)
-            uint8_t FileClose()
-            uint8_t FileWrite(cost char*)
-        }
-    }
-    namespace adapter{
-        class ILinear_Potentiometer{
-            <<interface>> 
-            GetDisplacementInches()*
-            GetDisplacementMillimeters()*
-            ComputeDisplacementPercentage()*
-        }
-        class LinearPotentiometer_SLS1322{
-            GetDisplacementInches()
-            GetDisplacementMillimeters()
-            ComputeDisplacementPercentage()
-        }
-    }
-    
-    namespace platform{
-        class ComponentInterfaceBridge {
-            LinearPotentiometer* GetLinearPotentiometer(LinPotLocation location)
-            SdDataLogger* GetSdDataLogger()
-            -DaqPin Map Pins
-        }
-    }
-    DAQ --|> ILinear_Potentiometer
-    DAQ --|> IDataLogger
-    SdDataLogger --|> IDataLogger
-    LinearPotentiometer_SLS1322 --|> ILinear_Potentiometer
-    ComponentInterfaceBridge --|> LinearPotentiometer_SLS1322
-    ComponentInterfaceBridge --|> SdDataLogger
-
-   
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
 ```
