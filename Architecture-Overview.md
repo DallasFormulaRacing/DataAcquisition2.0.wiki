@@ -21,52 +21,61 @@
     classDiagram
         namespace application{
             class DAQ{
-                bool file_is_open
-                char file_name_[16]
-                char write_buffer
-                uint8_t status
-                void Init()
-                void Read()
-                void Write(float timestamp, bool data_logging_enable)
+                +bool file_is_open
+                +char file_name_[16]
+                +char write_buffer
+                +uint8_t status
+                +void Init()
+                +void Read()
+                +void Write(float timestamp, bool data_logging_enable)
             }
             class IDataLogger{
                 <<interface>>
-                char write_buffer_;
+                +char write_buffer_;
 
-                uint8_t Mount(BlockDevice*)*
-                uint8_t Unmount()*
-                uint8_t FileOpen(char*)*
-                uint8_t FileClose()*
-                uint8_t FileWrite(cost char*)*
+                +uint8_t Mount(BlockDevice*)*
+                +uint8_t Unmount()*
+                +uint8_t FileOpen(char*)*
+                +uint8_t FileClose()*
+                +uint8_t FileWrite(cost char*)*
             }
             class SdDataLogger{
-                char write_buffer_;
+                +char write_buffer_;
+                -SDBlockDevice block_device_
+                -FATFileSystem file_system_{"fs"}
+                -FILE* data_file_
 
-                uint8_t Mount(BlockDevice*)
-                uint8_t Unmount()
-                uint8_t FileOpen(char*)
-                uint8_t FileClose()
-                uint8_t FileWrite(cost char*)
+                +uint8_t Mount(BlockDevice*)
+                +uint8_t Unmount()
+                +uint8_t FileOpen(char*)
+                +uint8_t FileClose()
+                +uint8_t FileWrite(cost char*)
             }
         }
         namespace adapter{
             class ILinear_Potentiometer{
                 <<interface>> 
-                GetDisplacementInches()*
-                GetDisplacementMillimeters()*
-                ComputeDisplacementPercentage()*
+                +GetDisplacementInches()*
+                +GetDisplacementMillimeters()*
+                +ComputeDisplacementPercentage()*
             }
             class LinearPotentiometer_SLS1322{
-                GetDisplacementInches()
-                GetDisplacementMillimeters()
-                ComputeDisplacementPercentage()
+                +GetDisplacementInches()
+                +GetDisplacementMillimeters()
+                +ComputeDisplacementPercentage()
+
+                -AnalogIn analog_input_monitor_;
+                -float displacement_percentage
+                -constant uint16_t kAnalogRange
+                -constant uint16_t kMaxLengthInches
+                -constant float kMaxLengthMillimeters
             }
         }
         
         namespace platform{
             class ComponentInterfaceBridge {
-                LinearPotentiometer* GetLinearPotentiometer(LinPotLocation location)
-                SdDataLogger* GetSdDataLogger()
+                +LinearPotentiometer* GetLinearPotentiometer(LinPotLocation location)
+                +SdDataLogger* GetSdDataLogger()
                 -DaqPin Map Pins
             }
         }
