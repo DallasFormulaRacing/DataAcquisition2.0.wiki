@@ -29,6 +29,8 @@
                 void Read()
                 void Write(float timestamp, bool data_logging_enable)
             }
+            link DAQ "https://github.com/DallasFormulaRacing/DataAcquisition2.0/tree/develop/DAQ_System/Source/Application/DAQ"
+
             class IDataLogger{
                 <<interface>>
                 char write_buffer_;
