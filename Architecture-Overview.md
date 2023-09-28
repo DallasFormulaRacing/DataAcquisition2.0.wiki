@@ -18,6 +18,7 @@
 * **Platform-dependent** code in respect to the microcontroller board or microprocessor (although, ST's HAL & ARM's Mbed libraries should take care of most of this)
 
 ```mermaid
+
 classDiagram
     namespace application{
         class DAQ{
