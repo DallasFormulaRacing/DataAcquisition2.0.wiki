@@ -90,5 +90,5 @@
         DAQ ..> IDataLogger
 
         ComponentInterfaceBridge --o DAQ
-end
+'end'
 ```
