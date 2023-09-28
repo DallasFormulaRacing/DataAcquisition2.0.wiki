@@ -42,7 +42,7 @@
             class SdDataLogger{
                 +char write_buffer_;
                 -SDBlockDevice block_device_
-                -FATFileSystem file_system_{"fs"}
+                -FATFileSystem file_system_(fs)
                 -FILE* data_file_
 
                 +uint8_t Mount(BlockDevice*)
