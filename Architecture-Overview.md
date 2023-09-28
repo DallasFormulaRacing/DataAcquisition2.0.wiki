@@ -84,5 +84,6 @@
         DAQ ..> ILinear_Potentiometer
         DAQ ..> IDataLogger
 
-        ComponentInterfaceBridge --o DAQ 
+        ComponentInterfaceBridge --o DAQ
+end
 ```
