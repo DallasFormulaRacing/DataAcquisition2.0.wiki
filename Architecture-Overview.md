@@ -18,70 +18,68 @@
 * **Platform-dependent** code in respect to the microcontroller board or microprocessor (although, ST's HAL & ARM's Mbed libraries should take care of most of this)
 
 ```mermaid
-    classDiagram
-        subgraph DAQ Workspace
-            class DAQ{
-                bool file_is_open
-                char file_name_[16]
-                char write_buffer
-                uint8_t status
-                void Init()
-                void Read()
-                void Write(float timestamp, bool data_logging_enable)
-            }
-            link DAQ "https://github.com/DallasFormulaRacing/DataAcquisition2.0/tree/develop/DAQ_System/Source/Application/DAQ"
+classDiagram
+    class DAQ {
+        bool file_is_open
+        char file_name_[16]
+        char write_buffer
+        uint8_t status
+        void Init()
+        void Read()
+        void Write(float timestamp, bool data_logging_enable)
+    }
+    link DAQ "https://github.com/DallasFormulaRacing/DataAcquisition2.0/tree/develop/DAQ_System/Source/Application/DAQ"
 
-            class IDataLogger{
-                <<interface>>
-                char write_buffer_;
+class IDataLogger {
+    <<interface>>
+    char write_buffer_;
 
-                uint8_t Mount(BlockDevice*)*
-                uint8_t Unmount()*
-                uint8_t FileOpen(char*)*
-                uint8_t FileClose()*
-                uint8_t FileWrite(cost char*)*
-            }
-            class SdDataLogger{
-                char write_buffer_;
+    uint8_t Mount(BlockDevice*)*
+    uint8_t Unmount()*
+    uint8_t FileOpen(char*)*
+    uint8_t FileClose()*
+    uint8_t FileWrite(cost char*)*
+    }
 
-                uint8_t Mount(BlockDevice*)
-                uint8_t Unmount()
-                uint8_t FileOpen(char*)
-                uint8_t FileClose()
-                uint8_t FileWrite(cost char*)
-            }
-        
-        subgraph adapter
-            class ILinear_Potentiometer{
-                <<interface>> 
-                GetDisplacementInches()*
-                GetDisplacementMillimeters()*
-                ComputeDisplacementPercentage()*
-            }
-            class LinearPotentiometer_SLS1322{
-                GetDisplacementInches()
-                GetDisplacementMillimeters()
-                ComputeDisplacementPercentage()
-            }
-        
-        
-        subgraph platform
-            class ComponentInterfaceBridge {
-                LinearPotentiometer* GetLinearPotentiometer(LinPotLocation location)
-                SdDataLogger* GetSdDataLogger()
-                -DaqPin Map Pins
-            }
-        
-    
-        SdDataLogger ..|> IDataLogger   
-        LinearPotentiometer_SLS1322 ..|> ILinear_Potentiometer   
+class SdDataLogger {
+    char write_buffer_;
 
-        ComponentInterfaceBridge <|-- LinearPotentiometer_SLS1322
-        ComponentInterfaceBridge <|-- SdDataLogger
+    uint8_t Mount(BlockDevice*)
+    uint8_t Unmount()
+    uint8_t FileOpen(char*)
+    uint8_t FileClose()
+    uint8_t FileWrite(cost char*)
+}
         
-        DAQ ..> ILinear_Potentiometer
-        DAQ ..> IDataLogger
+class ILinear_Potentiometer {
+    <<interface>> 
+    GetDisplacementInches()*
+    GetDisplacementMillimeters()*
+    ComputeDisplacementPercentage()*
+}
 
-        ComponentInterfaceBridge --o DAQ 
+class LinearPotentiometer_SLS1322 {
+    GetDisplacementInches()
+    GetDisplacementMillimeters()
+    ComputeDisplacementPercentage()
+}
+        
+class ComponentInterfaceBridge {
+    LinearPotentiometer* GetLinearPotentiometer(LinPotLocation location)
+    SdDataLogger* GetSdDataLogger()
+    DaqPin Map Pins
+}
+        
+SdDataLogger ..|> IDataLogger   
+LinearPotentiometer_SLS1322 ..|> ILinear_Potentiometer   
+
+ComponentInterfaceBridge <|-- LinearPotentiometer_SLS1322
+ComponentInterfaceBridge <|-- SdDataLogger
+        
+DAQ ..> ILinear_Potentiometer
+DAQ ..> IDataLogger
+
+ComponentInterfaceBridge --o DAQ 
+
 end
 ```
