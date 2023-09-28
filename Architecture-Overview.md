@@ -19,6 +19,7 @@
 
 ```mermaid
     classDiagram
+        namespace application{
             class DAQ{
                 +bool file_is_open
                 +char file_name_[16]
@@ -50,7 +51,8 @@
                 +uint8_t FileClose()
                 +uint8_t FileWrite(cost char*)
             }
-
+        }
+        namespace adapter{
             class ILinear_Potentiometer{
                 <<interface>> 
                 +GetDisplacementInches()*
@@ -68,12 +70,15 @@
                 -constant uint16_t kMaxLengthInches
                 -constant float kMaxLengthMillimeters
             }
-
+        }
+        
+        namespace platform{
             class ComponentInterfaceBridge {
                 +LinearPotentiometer* GetLinearPotentiometer(LinPotLocation location)
                 +SdDataLogger* GetSdDataLogger()
                 -DaqPin Map Pins
             }
+        }
     
         SdDataLogger ..|> IDataLogger   
         LinearPotentiometer_SLS1322 ..|> ILinear_Potentiometer   
@@ -84,6 +89,5 @@
         DAQ ..> ILinear_Potentiometer
         DAQ ..> IDataLogger
 
-        ComponentInterfaceBridge --o DAQ
-end
+        ComponentInterfaceBridge --o DAQ 
 ```
