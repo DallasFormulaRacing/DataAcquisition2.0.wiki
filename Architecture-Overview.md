@@ -20,62 +20,19 @@
 ```mermaid
 
 classDiagram
-    namespace application{
-        class DAQ{
-            bool file_is_open
-            char file_name_[16]
-            char write_buffer
-            uint8_t status
-            void Init()
-            void Read()
-            void Write(float timestamp, bool data_logging_enable)
-        }
-        class IDataLogger{
-            <<interface>>
-            char write_buffer_;
-
-            uint8_t Mount(BlockDevice*)*
-            uint8_t Unmount()*
-            uint8_t FileOpen(char*)*
-            uint8_t FileClose()*
-            uint8_t FileWrite(cost char*)*
-        }
-        class SdDataLogger{
-            char write_buffer_;
-
-            uint8_t Mount(BlockDevice*)
-            uint8_t Unmount()
-            uint8_t FileOpen(char*)
-            uint8_t FileClose()
-            uint8_t FileWrite(cost char*)
-        }
-    }
-    namespace adapter{
-        class ILinear_Potentiometer{
-            <<interface>> 
-            GetDisplacementInches()*
-            GetDisplacementMillimeters()*
-            ComputeDisplacementPercentage()*
-        }
-        class LinearPotentiometer_SLS1322{
-            GetDisplacementInches()
-            GetDisplacementMillimeters()
-            ComputeDisplacementPercentage()
-        }
-    }
-    
-    namespace platform{
-        class ComponentInterfaceBridge {
-            LinearPotentiometer* GetLinearPotentiometer(LinPotLocation location)
-            SdDataLogger* GetSdDataLogger()
-            -DaqPin Map Pins
-        }
-    }
-    DAQ --|> ILinear_Potentiometer
-    DAQ --|> IDataLogger
-    SdDataLogger --|> IDataLogger
-    LinearPotentiometer_SLS1322 --|> ILinear_Potentiometer
-    ComponentInterfaceBridge --|> LinearPotentiometer_SLS1322
-    ComponentInterfaceBridge --|> SdDataLogger
-
+Class01 <|-- AveryLongClass : Cool
+<<Interface>> Class01
+Class09 --> C2 : Where am I?
+Class09 --* C3
+Class09 --|> Class07
+Class07 : equals()
+Class07 : Object[] elementData
+Class01 : size()
+Class01 : int chimp
+Class01 : int gorilla
+class Class10 {
+  <<service>>
+  int id
+  size()
+}
 ```
