@@ -1,11 +1,20 @@
 ## CAN FD
-* [ST: External Loopback Mode](https://www.youtube.com/watch?v=4xVnlDdouBg)
+* STMicroelectronics
+  * [External Loopback Mode](https://www.youtube.com/watch?v=4xVnlDdouBg)
+  * [FDCAN Normal Operating Mode](https://www.youtube.com/watch?v=xGRvVKfs2-0)
+  * Application Note - [Intro to FDCAN peripherals for stm32 product classes](https://www.st.com/resource/en/application_note/an5348-introduction-to-fdcan-peripherals-for-stm32-product-classes-stmicroelectronics.pdf)
 * ControllersTech
   * [Loopback Mode](https://www.youtube.com/watch?v=kXyzaaSk6Qs)
   * [Loopback Mode, filter config](https://www.youtube.com/watch?v=JfWlIY0zAIc)
 
 ## CAN 2.0
 * [ControllersTech: CAN Normal Mode](https://www.youtube.com/watch?v=KHNRftBa1Vc)
+
+## CAN FD vs 2.0
+* [Benefits & Challenges of Both](https://www.linkedin.com/advice/3/what-benefits-challenges-using-can-fd-over#:~:text=CAN%20FD%20is%20an%20extension,the%20arbitration%20and%20acknowledgment%20phases.)
+* [Transitioning from 2.0 to FD](https://www.can-cia.org/fileadmin/resources/documents/proceedings/2015_esparza.pdf)
+* [Can 2.0 Vs. Can Fd](https://medium.com/@dorlecontrols/can-2-0-vs-can-fd-the-evolution-of-controller-area-network-4994c9ef0116)
+* [CAN FD Wikipedia page](https://en.wikipedia.org/wiki/CAN_FD)
 
 ## Timing Calculators
 * [Bit Timing Calculator for CAN FD](https://www.kvaser.com/support/calculators/can-fd-bit-timing-calculator/)
@@ -25,6 +34,11 @@
 * [Two STMs](https://os.mbed.com/users/hudakz/code/CAN_Hello/)
 
 ## Misc.
+* [Arduino spi-to-can transmitter shield](https://learn.sparkfun.com/tutorials/can-bus-shield-hookup-guide/all)
+  * OBD-II pins:
+    * Hi - 3
+    * Lo - 5
+    * Ground - 2
 * [Mbed's CAN API](https://os.mbed.com/docs/mbed-os/v6.16/apis/other-driver-apis.html)
 * [Building the Circuit with the MCP2551 IC](http://www.learningaboutelectronics.com/Articles/MCP2551-CAN-transceiver-circuit.php)
 * [SOIC to DIP soldering package](https://learn.sparkfun.com/tutorials/8-pin-soic-to-dip-adapter-hookup-guide/all)
