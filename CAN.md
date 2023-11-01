@@ -22,7 +22,7 @@ How do we configure FD to work with 2.0?
 - [STM32H7 CAN FD configured as classic CAN 2.0](https://community.st.com/t5/stm32cubemx-mcus/stm32h7-can-fd-configured-as-classic-can-2-0/td-p/302981)
 - [CAN Bus 2.0 and CAN bus FD](https://community.st.com/t5/stm32-mcus-products/can-bus-2-0-and-can-bus-fd/td-p/156233)
 - [Is there hardware compatibility between CAN 2.0 High Speed, Low Speed and CAN-FD?](https://electronics.stackexchange.com/questions/485518/is-there-hardware-compatibility-between-can-2-0-high-speed-low-speed-and-can-fd)
-- [CAN and CAN-FD — a brief tutorial] (https://www.computer-solutions.co.uk/info/Embedded_tutorials/can_tutorial.htm)
+- [CAN and CAN-FD — a brief tutorial](https://www.computer-solutions.co.uk/info/Embedded_tutorials/can_tutorial.htm)
 - [Compatibility of CAN and CAN FD](https://noelscher.com/blog/posts/compatibility-of-can-and-can-fd/)
 - [CAN FD — the basic idea](https://www.can-cia.org/can-knowledge/can/can-fd/)
 - [Adventures with CAN FD using open-source firmware](https://www.quantulum.co.uk/blog/adventures-in-can-fd/)
