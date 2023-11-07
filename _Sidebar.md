@@ -1,8 +1,5 @@
 [🏁 Home](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki)
 
-**Hardware Design**
-- [System Overview & PCB](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/System-Overview-&-PCB)
-
 **Firmware Design**
 - [Tech Stack](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tech-Stack)
 - [Architecture Overview](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Architecture-Overview)
@@ -23,8 +20,6 @@
 - [Tie Rod Load & Steering Column Torque Sensors](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tie-Rod-Load-&-Steering-Column-Torque-Sensors)
 - [Tire Temps](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tire-Temps)
 - [CAN](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/CAN)
-- [New Radiator-Related Sensors](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/New-Radiator-Related-Sensors)
-
 
 **Tools**
 - [Viewing Serial Output](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/viewing-serial-output)
