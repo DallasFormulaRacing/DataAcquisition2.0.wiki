@@ -63,21 +63,52 @@ class LinearPotentiometer_SLS1322 {
     GetDisplacementMillimeters()
     ComputeDisplacementPercentage()
 }
+
+class Accelerometer_LSM303DLHC {
+    GetAcceleration()
+    ComputeAcceleration()
+}
+
+class IAccelerometer {
+    <<interface>>
+    GetAcceleration()*
+    ComputeAcceleration()*
+}
+
+class Gyroscope_L3GD20H {
+    short* GetDegreesPerSecond()
+    float* GetRadiansPerSecond()
+    bool ComputeAngularVelocity()
+}
+
+class IGyroscope {
+    short* GetDegreesPerSecond()*
+    float* GetRadiansPerSecond()*
+    bool ComputeAngularVelocity()*
+}
         
 class ComponentInterfaceBridge {
     LinearPotentiometer* GetLinearPotentiometer(LinPotLocation location)
     SdDataLogger* GetSdDataLogger()
-    DaqPin Map Pins
+    DaqPinMap Pins
 }
+
         
 SdDataLogger ..|> IDataLogger   
 LinearPotentiometer_SLS1322 ..|> ILinear_Potentiometer   
+Accelerometer_LSM303DLHC ..|> IAccelerometer
+Gyroscope_L3GD20H ..|> IGyroscope 
+
 
 ComponentInterfaceBridge <|-- LinearPotentiometer_SLS1322
 ComponentInterfaceBridge <|-- SdDataLogger
+ComponentInterfaceBridge <|-- Accelerometer_LSM303DLHC 
+ComponentInterfaceBridge <|-- Gyroscope_L3GD20H 
         
 DAQ ..> ILinear_Potentiometer
 DAQ ..> IDataLogger
+DAQ ..> IAccelerometer
+DAQ ..> IGyroscope
 
 ComponentInterfaceBridge --o DAQ 
 
