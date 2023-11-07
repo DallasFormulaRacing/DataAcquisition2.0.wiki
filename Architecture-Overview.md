@@ -82,6 +82,7 @@ class Gyroscope_L3GD20H {
 }
 
 class IGyroscope {
+    <<interface>>
     short* GetDegreesPerSecond()*
     float* GetRadiansPerSecond()*
     bool ComputeAngularVelocity()*
