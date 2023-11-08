@@ -46,5 +46,11 @@ Example:
 
 ![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/ad12bfe2-138d-4547-89de-317f7b967b19)
 
+Example:
+- In the Task1 thread, a byte array `data` is initialized with `Hello TASK1\n`.
+- To find this in memory, click on the Stack Start address (`0x2000 0ed0`) of the Task1 Thread.
+- You will find the decoded ASCII characters in the Decoded Text area.
+
+![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/2b2e10d0-dcfb-41ac-b1ab-8ba5310c1ae3)
 
 
