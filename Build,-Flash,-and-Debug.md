@@ -76,3 +76,11 @@
 - Note that initializing the debugger also flashes the board.
 - You can hit "Resume" to allow the board to run.
 - Performing these debugging steps without a breakpoint is essentially the same as flashing the board and pressing the reset button.
+
+![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/ffca5db3-05fa-4af0-91e5-d0c41a09511a)
+
+This gets you access to:
+- Local variables
+- Registers
+- Values updated via Watch expressions.
+- Peripheral view — see the contents of registers and peripherals.
