@@ -30,10 +30,6 @@
 - [Tire Temps](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tire-Temps)
 - [CAN](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/CAN)
 
-
-**Learning Resources**
-- [Onboarding](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/onboarding)
-
-
-**Miscellaneous**
+**Deprecated**
+- [Programming with Mbed](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Programming-with-Mbed)
 - [HAL Location in Mbed File Directory](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/HAL-Location-in-Mbed-File-Directory)
