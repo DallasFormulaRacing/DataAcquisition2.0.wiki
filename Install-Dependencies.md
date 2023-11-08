@@ -1,6 +1,8 @@
-### Updating the Microcontroller's Drivers
+### Installing Drivers
+* First, install the drivers of your local host PC. Do not connect the stm32 board just yet.
 * Install and run the [ST-Link Driver](https://os.mbed.com/teams/st/wiki/ST-Link-Driver)
   * Follow the instructions in `readme.txt`
+* Next, update the firmware of the stm32 device.
 * Install [Nucleo Firmware](https://os.mbed.com/teams/ST/wiki/Nucleo-Firmware)
   * Run `ST-LinkUpgrade.exe`
   * At this point, connect the STM32 board to your PC with the USB cable
