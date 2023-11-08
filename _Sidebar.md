@@ -19,7 +19,7 @@
 - [Sync & Async Components](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Sync-&-Async-Components)
 
 **Components**
-- [Data Logging Storage](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Data-Logging-Storage)
+- [Data Logger](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Data-Logger)
 - [Linear Suspension Travel Potentiometers](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Suspension-Potentiometers)
 - IMU & Motion
   - [Accelerometer](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Accelerometer)
