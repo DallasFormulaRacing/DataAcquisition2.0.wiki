@@ -55,22 +55,24 @@
 ***
 
 ## Flashing the Board
-### Method 1: Debugging
-- Launch the debugger
-
-![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/7275f762-9913-4faa-ad51-371228a5b19a)
-
-### Method 2: Using CubeCLT
+### Method 1: Using CubeCLT
 - Open the terminal
 - At the project's root directory, run the following command: `STM32_Programmer_CLI -c port=SWD -w ./build/debug/build/blinkf411.elf 0x08000000`
 - This command is enabling SWD for programming, and writing to the started address of the "code region" in flash memory (namely, `0x08000000`)
 
-### Method 3: Using a Pre-Configured VSCode "Task"
+### Method 2: Using a Pre-Configured VSCode "Task"
 - Assuming a Windows platform, press `ctrl+p`
 - Type `task`
 - Select `Flash`
 - This task is defined in the `.vs/tasks.json` file, and uses commands made available through stm32CubeCLT (Command Line Tool).
+- Since this uses the CLT's commands, **you may have to press the reset button **for the dev board to run your newly flashed code.
 
+## Debugging
+- Set a breakpoint
+- Launch the debugger
 
+![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/7275f762-9913-4faa-ad51-371228a5b19a)
 
-
+- Note that initializing the debugger also flashes the board.
+- You can hit "Resume" to allow the board to run.
+- Performing these debugging steps without a breakpoint is essentially the same as flashing the board and pressing the reset button.
