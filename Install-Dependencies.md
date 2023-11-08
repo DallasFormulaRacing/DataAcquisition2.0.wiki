@@ -19,9 +19,8 @@
   * dislike Eclipse IDE or anything remotely similar,
   * or prefer more modern tools.
 * If you chose **not** to use VSCode and instead develop with CubeIDE, you can jump straight to the [Download the Codebase](#download-the-codebase) section
-* TODO
 
-**From here on out, the setup instructions within the _Developer's Guide_ will cover building the codebase, flashing the board, debugging, and more, on VSCode only. CubeIDE will not be covered as it is already well-documented.**
+TODO
 
 ### Download the Codebase
 * Run the following `git` command
@@ -30,3 +29,8 @@ git clone https://github.com/DallasFormulaRacing/DataAcquisition2.0.git
 ```
 * Import the root directory of the project `DAQ_System/` into CubeIDE.
 * Import the project's `DAQ_System/.cproject` file into VSCode using the STM32 extension.
+
+
+***
+
+**From here on out, the setup instructions within the _Developer's Guide_ will cover building the codebase, flashing the board, debugging, and more, on VSCode only. CubeIDE will not be covered as it is already well-documented.**
