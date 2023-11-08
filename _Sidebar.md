@@ -2,7 +2,7 @@
 
 **Developer's Guide**
 - [Install Dependencies](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Install-Dependencies)
-- [Flash the Board]()
+- [Build and Flash](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Build-and-Flash)
 - [Debugging]()
 - [Viewing Serial Output](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/viewing-serial-output)
 - [Branch Naming Convention](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/branch-naming-convention)
