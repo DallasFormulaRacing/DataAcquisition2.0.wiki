@@ -11,7 +11,7 @@
 
 **Components**
 - [Data Logging Storage](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Data-Logging-Storage)
-- [Suspension Potentiometers](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Suspension-Potentiometers)
+- [Linear Suspension Travel Potentiometers](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Suspension-Potentiometers)
 - IMU & Motion
   - [Accelerometer](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Accelerometer)
   - [Gyroscope](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Gyroscope)
