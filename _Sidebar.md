@@ -1,5 +1,11 @@
 [🏁 Home](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki)
 
+**Developer's Guide**
+- [Branch Naming Convention](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/branch-naming-convention)
+- [Style Guide](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Style-Guide)
+- [Viewing Serial Output](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/viewing-serial-output)
+- [Debugging](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/debugging)
+
 **Firmware Design**
 - [Tech Stack](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tech-Stack)
 - [Architecture Overview](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Architecture-Overview)
@@ -20,15 +26,6 @@
 - [Tie Rod Load & Steering Column Torque Sensors](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tie-Rod-Load-&-Steering-Column-Torque-Sensors)
 - [Tire Temps](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tire-Temps)
 - [CAN](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/CAN)
-
-**Tools**
-- [Viewing Serial Output](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/viewing-serial-output)
-- [Debugging](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/debugging)
-
-
-**Guidelines**
-- [Branch Naming Convention](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/branch-naming-convention)
-- [Style Guide](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Style-Guide)
 
 
 **Learning Resources**
