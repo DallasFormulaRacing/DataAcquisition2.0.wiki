@@ -1,10 +1,10 @@
 [🏁 Home](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki)
 
 **Developer's Guide**
+- [Viewing Serial Output](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/viewing-serial-output)
 - [Branch Naming Convention](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/branch-naming-convention)
 - [Style Guide](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Style-Guide)
-- [Viewing Serial Output](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/viewing-serial-output)
-- [Debugging](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/debugging)
+- [Environment Troubleshooting](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Environment-Troubleshooting)
 
 **Firmware Design**
 - [Tech Stack](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Tech-Stack)
