@@ -27,3 +27,5 @@ git clone https://github.com/DallasFormulaRacing/DataAcquisition2.0.git
 ```
 * Import the root directory of the project `DAQ_System/` into CubeIDE.
 * Import the project's `DAQ_System/.cproject` file into VSCode using the STM32 extension.
+
+**From here on out, the setup instructions within the _Developer's Guide_ will cover building the codebase, flashing the board, debugging, and more, on VSCode only. CubeIDE will not be covered as it is already well-documented.**
