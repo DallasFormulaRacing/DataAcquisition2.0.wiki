@@ -6,12 +6,14 @@
 For example:
 - Suppose a USART peripheral is outputting serial data through a virtual COM port using the following configurations:
 
-![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/62caf56c-cdfa-46c6-908b-c293181af777)
+![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/2abc9bc9-7f62-429a-8c60-e2794efa9b89)
+
 
 - So, we replicate these settings on the Serial Viewer
   - Note, that for the 8-bit word length configured on USART, we set 7 data bits on the Serial Viewer. This is because the 8th bit is the stop bit.
 
-![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/7ee217f5-3375-4c3c-afb3-f351fa355adf)
+![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/9d42e2f7-33e8-4b8f-90fb-0a8566a1d93a)
+
 
 * It is worth noting that this VSCode extension allows you to log serial output as a text file.
 
