@@ -1,3 +1,6 @@
+TODO: Use a circular queue (aka circular ring buffer) to overwrite the oldest data payload.
+
+
 ### Implementation
 * Adafruit's [guide](https://learn.adafruit.com/adafruit-microsd-spi-sdio/pinouts) details how to connect to the breakout board through either SPI or SDIO. Here, we are using SPI.
 * Mbed
