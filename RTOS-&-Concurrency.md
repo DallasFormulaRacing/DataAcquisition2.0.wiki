@@ -1,0 +1,34 @@
+Data logging will be the most time consuming task. Setting this to a low priority to prevent preemption over sampling threads would ideal because 1) to avoid hanging too long mid-sampling, and 2) to transmit to the storage device while (almost) simultaneously reading. However, the [FatFS library has critical sections](https://irtos.sourceforge.net/FAT32_ChaN/doc/en/appnote.html#critical) that must not be interrupted. So, increasing the priority of data logging is reasonable to ensure no other task is preempting and interrupting.
+
+Some concerns with this approach:
+- Temporarily disabling interrupts may be necessary, but we need a consistent timer for setting a timestamp and queuing the payload.
+- Can DMA for SPI/SDIO/SDMMC/USB be used to alleviate this constraint?
+
+## Thread Priority Assignment
+- Data Logging
+  - Highest priority.
+  - Will periodically preempt over the sampling threads.
+- Data Sampling
+  - Each sensor to be sampled will be assigned its own thread for reading.
+  - All sensors will share the same priority level.
+
+## Interrupt signals
+Interrupt signals preempt over all tasks by default.
+- User button — to enable/disable data logging.
+- Hardware timer — to periodically indicate when to create a timestamp and post the current data payload to the queue.
+
+## Data Handling
+- Sampling threads will update an in-progress copy of a data payload struct.
+- Hardware timer will provide the timestamp and initiate inserting the payload into the queue.
+- The queue will be shared between the sampling and logging threads — a mutex is required.
+- The logging thread grab the next payload from the queue and maintain a local copy. So, requesting to lock the mutex to the queue will only be necessary when inserting to or grabbing from the queue.
+
+## Rate-Monotonic Scheduling (RMS)
+
+# Mbed
+- Based off of CMSIS-RTOS, which is not an RTOS itself — tt's a wrapper API layer for portability
+- Mbed does not use FreeRTOS under the hood, it may be using Keil RTX
+- **Mbed does not support multi-core usage**, and neither does vanilla FreeRTOS (there is a port of it for ARM that does)
+- FreeRTOS is already available as a CMSIS pack
+
+*We have no choice but to migrate to a different development environment, for when we upgrade to a dual-core DAQ...*
