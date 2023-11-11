@@ -11,6 +11,8 @@ Or, I may be misunderstanding an interruption due to an "accidental failure" wit
 
 If using a hardware timer is an issue for creating more accurate timestamps, the data logging task can create the timestamp at the beginning of its routine by calculating using the frequency and tick count.
 
+Keeping the logging task in highest priority may still be of interest to prevent the queue from being overflowed and losing timestamps. Giving it a lower priority may risk "starving" it due to the sheer amount of sampling threads that will be preempting.
+
 ## Thread Priority Assignment
 - Data Logging
   - Highest priority.
