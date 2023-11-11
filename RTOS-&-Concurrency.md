@@ -6,6 +6,11 @@ Some concerns with this approach:
 
 This approach seems to work on other projects. Setting FatFS to a lower priority seems to lead to hard fault errors or unreliable data logging. Making it the highest priority fixed the issues, according to forums. There is an example project using FreeRTOS, FatFS (across two different tasks), and an LED blinky [here](https://github.com/Bsm-B/Stm32-FatFs-FreeRTOS/tree/main).
 
+Or, I may be misunderstanding an interruption due to an "accidental failure" with a typical interrupt signal. From the FatFS API docs:
+> accidental failure, such as sudden blackout, incorrect disk removal and unrecoverable disk error
+
+If using a hardware timer is an issue for creating more accurate timestamps, the data logging task can create the timestamp at the beginning of its routine by calculating using the frequency and tick count.
+
 ## Thread Priority Assignment
 - Data Logging
   - Highest priority.
