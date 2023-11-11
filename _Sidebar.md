@@ -14,7 +14,7 @@
 - [Architecture Overview](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Architecture-Overview)
 - [File Structure](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/file-structure)
 - [State Machine](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/State-Machine)
-- [RTOS](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/RTOS)
+- [RTOS & Concurrency](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/RTOS-&-Concurrency)
 - [Interrupt Timers & Callback Functions](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Interrupt-Timers-&-Callback-Functions)
 - [Sync & Async Components](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Sync-&-Async-Components)
 
