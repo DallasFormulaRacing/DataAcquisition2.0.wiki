@@ -4,6 +4,8 @@ Some concerns with this approach:
 - Temporarily disabling interrupts may be necessary, but we need a consistent timer for setting a timestamp and queuing the payload.
 - Can DMA for SPI/SDIO/SDMMC/USB be used to alleviate this constraint?
 
+This approach seems to work on other projects. Setting FatFS to a lower priority seems to lead to hard fault errors or unreliable data logging. Making it the highest priority fixed the issues, according to forums. There is an example project using FreeRTOS, FatFS (across two different tasks), and an LED blinky [here](https://github.com/Bsm-B/Stm32-FatFs-FreeRTOS/tree/main).
+
 ## Thread Priority Assignment
 - Data Logging
   - Highest priority.
