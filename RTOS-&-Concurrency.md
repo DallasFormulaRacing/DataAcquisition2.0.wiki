@@ -31,6 +31,7 @@ Interrupt signals preempt over all tasks by default.
 - Hardware timer will provide the timestamp and initiate inserting the payload into the queue.
 - The queue will be shared between the sampling and logging threads — a mutex is required.
 - The logging thread grab the next payload from the queue and maintain a local copy. So, requesting to lock the mutex to the queue will only be necessary when inserting to or grabbing from the queue.
+- Idea: enable a semaphore at the hardware timer interrupt. A task dedicated to creating a timestamp and inserting to the queue may use this semaphore, and have a priority over the sampling tasks but lesser than that of the logging task. This may be better than interrupting mid-log and creating a timestamp immediately or waiting until the next log to associate data payload with a timestamp.
 
 ## Rate-Monotonic Scheduling (RMS)
 
