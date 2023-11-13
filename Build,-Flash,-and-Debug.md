@@ -1,3 +1,9 @@
+## Table of Contents
+1. [Before You Start](#before-you-start)
+2. [Opening the Project](#opening-the-project)
+3. [Compiling/Building](#compiling-/-building)
+  i. [Method 1: Using GUI Buttons](#method-1:-using-gui-buttons)
+
 ## Before You Start
 - To be safe that the `.ioc` file is not an issue, make sure you can build the program on CubeIDE.
 - Install the following dependencies:
@@ -18,7 +24,7 @@
 
 
 ***
-## Cleaning
+## Cleaning Previous Builds
 - Deleting old build files (binaries, executables, debugging meta-data, etc.) may be necessary only occasionally.
 - Do this first step if you want to ensure a "clean build."
 - Under the CMake extension, click the ellipsis button to **clean** the project. This is removing any lingering binaries and executables from previous builds.
