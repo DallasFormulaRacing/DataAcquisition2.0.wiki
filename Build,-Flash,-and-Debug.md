@@ -1,8 +1,9 @@
 ## Table of Contents
-1. [Before You Start](#before-you-start)
-2. [Opening the Project](#opening-the-project)
-3. [Compiling/Building](#compiling-/-building)
-  i. [Method 1: Using GUI Buttons](#method-1:-using-gui-buttons)
+- [Before You Start](#before-you-start)
+- [Opening the Project](#opening-the-project)
+- [Compiling/Building](#compiling-/-building)
+  * [Opening the Project](#opening-the-project)
+  * 
 
 ## Before You Start
 - To be safe that the `.ioc` file is not an issue, make sure you can build the program on CubeIDE.
