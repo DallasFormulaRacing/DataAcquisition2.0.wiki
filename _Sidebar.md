@@ -5,6 +5,7 @@
 - [Build, Flash, and Debug](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Build,-Flash,-and-Debug)
 - [Viewing Serial Output](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Viewing-serial-output)
 - [Viewing RTOS Threads, Queues, and Memory](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Viewing-RTOS-Threads,-Queues,-and-Memory)
+- [CubeIDE and CubeMx Settings](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/CubeIDE-and-CubeMX-Settings)
 - [Branch Naming Convention](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/branch-naming-convention)
 - [Style Guide](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Style-Guide)
 - [Environment Troubleshooting](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Environment-Troubleshooting)
