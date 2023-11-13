@@ -1,0 +1,8 @@
+- Simple state machine
+- Flags (e.g., enabling/disabling logging)
+- Queue
+- Mutex for queue
+- Semaphore for component initialization
+- Data payload instance currently being written to
+- Data payload instance currently being read from
+- Smart pointers to component interfaces
