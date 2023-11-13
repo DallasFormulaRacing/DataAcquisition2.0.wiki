@@ -38,6 +38,7 @@
 ![image](https://github.com/crsz20/blink_411/assets/71054319/66d46963-44b8-4283-87a2-95b523ff7e8d)
 
 
+***
 ## Compiling/Building
 
 ### Method 1: Using GUI Buttons
@@ -65,7 +66,6 @@
 
 
 ***
-
 ## Flashing the Board
 ### Method 1: Using CubeCLT
 - Open the terminal
@@ -79,6 +79,8 @@
 - This task is defined in the `.vs/tasks.json` file, and uses commands made available through stm32CubeCLT (Command Line Tool).
 - Since this uses the CLT's commands, **you may have to press the reset button **for the dev board to run your newly flashed code.
 
+
+***
 ## Debugging
 - Set a breakpoint
 - Launch the debugger
