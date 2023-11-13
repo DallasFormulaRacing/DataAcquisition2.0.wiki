@@ -2,8 +2,13 @@
 - [Before You Start](#before-you-start)
 - [Opening the Project](#opening-the-project)
 - [Compiling/Building](#compiling-/-building)
-  * [Opening the Project](#opening-the-project)
-  * 
+  1. [Method 1: Using GUI Buttons](#method-1-using-gui-buttons)
+  2. [Method 2: Using the Command Line](#method-2-using-the-command-line)
+  3. [Method 3: Using a Pre-Configured VSCode "Task"](#method-3-using-a-pre-configured-vscode-task)
+- [Flashing the Board](#flashing-the-board)
+  1. [Method 1: Using CubeCLT](#method-1-using-cubeclt)
+  2. [Method 2: Using a Pre-Configured VSCode "Task"](#method-2-using-a-pre-configured-vscode-task)
+- [Debugging](#debugging)
 
 ## Before You Start
 - To be safe that the `.ioc` file is not an issue, make sure you can build the program on CubeIDE.
