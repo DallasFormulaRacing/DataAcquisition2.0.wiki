@@ -1,7 +1,7 @@
 ## Table of Contents
 - [CubeIDE](#cubeide)
   1. [`printf` Retargeting](#printf-retargeting)
-  2, [Enabling Floating Point Values for `printf`](#enabling-floating-point-values-for-printf)
+  2. [Enabling Floating Point Values for `printf`](#enabling-floating-point-values-for-printf)
   3. [Separating C & C++](#separating-c--c)
 - [CubeMX](#cubemx)
   * [Analog](#analog)
