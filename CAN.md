@@ -1,3 +1,14 @@
+## SAE J1939 Standard References
+- [Touch encoder product](https://grayhill.github.io/comm_protocols/sae_j1939.html)
+- GitHub: [Open-SAE-J1939](https://github.com/DanielMartensson/Open-SAE-J1939)
+  - Note the 3 other repos linked in the README
+- [KSaver's Intro](https://www.kvaser.com/about-can/higher-layer-protocols/j1939-introduction/)
+  - Note that you can click to the next page for more info
+- [Vector's Intro](https://cdn.vector.com/cms/content/know-how/_application-notes/AN-ION-1-3100_Introduction_to_J1939.pdf)
+- [Bukhard's Intro](https://embeddeduse.com/2020/01/17/introduction-to-the-sae-j1939-standard/)
+- [Understanding J1939](https://www.influxbigdata.in/j1939)
+- [Colorato State University presentation](https://www.engr.colostate.edu/~jdaily/CyberBoat/Introduction%20to%20SAE%20J1939%20-%20CyberBoat%202022.pdf)
+
 ## CAN FD
 * STMicroelectronics
   * [External Loopback Mode](https://www.youtube.com/watch?v=4xVnlDdouBg)
