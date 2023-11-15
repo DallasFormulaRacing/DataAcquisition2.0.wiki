@@ -1,3 +1,8 @@
+## Salae Logic Analyzer Guides
+- [CAN Analyzer: User-Guide](https://support.saleae.com/protocol-analyzers/analyzer-user-guides/using-can)
+- [Learn CAN](https://support.saleae.com/tutorials/learning-portal/learning-resources/learn-can)
+  - Has a decent list for each bit on the bus
+
 ## SAE J1939 Standard References
 - [Touch encoder product](https://grayhill.github.io/comm_protocols/sae_j1939.html)
 - GitHub: [Open-SAE-J1939](https://github.com/DanielMartensson/Open-SAE-J1939)
