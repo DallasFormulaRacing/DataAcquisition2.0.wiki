@@ -4,6 +4,7 @@
   2. [Enabling Floating Point Values for `printf`](#enabling-floating-point-values-for-printf)
   3. [Separating C & C++](#separating-c--c)
 - [CubeMX](#cubemx)
+  * [Code Generator](#code-generator)
   * [Analog](#analog)
     1. [ADC1](#adc1)
   * [System Core](#system-core)
@@ -68,6 +69,13 @@ extern "C" {
 ***
 # CubeMx
 Configurations we made to `.ioc` configs for code generation through CubeMX.
+
+## Code Generator
+- To split the auto-generated code on a per-peripheral basis, open the `.ioc` file > Project Manager > Code Generator > Enable `Generate peripheral initialization as a pair of '.c/.h' files per peripheral`
+
+![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/e2d5cda2-56c5-4d17-b111-c7919781a13a)
+
+
 
 ## Analog
 ### ADC1
