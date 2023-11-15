@@ -8,6 +8,7 @@
 - [CubeIDE and CubeMx Settings](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/CubeIDE-and-CubeMX-Settings)
 - [Branch Naming Convention](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/branch-naming-convention)
 - [Style Guide](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Style-Guide)
+- [Unit Testing](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Unit-Testing)
 - [Environment Troubleshooting](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Environment-Troubleshooting)
 
 **Firmware Design**
