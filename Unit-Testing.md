@@ -6,6 +6,7 @@ docker build -t ubuntu-build-image ./Tests
 ```
 
 - Using the image, create a container, start the container, and mount the volume to the project:
+  - Note that this command must be used at the shared parent directory of both `Tests/` and the firmware.
 ```
 docker run -itd --name daq-container -v .:/DAQ_System ubuntu-build-image
 ```
