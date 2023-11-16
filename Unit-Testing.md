@@ -1,4 +1,6 @@
 ## Building the Linux Environment using Docker
+Note: If on Windows, it may be best to run these commands on command prompt instead of on Git Bash
+
 - `cd` into `./DAQ_System`
 - Build the docker image using the Dockerfile:
 ```
@@ -20,20 +22,21 @@ docker attach daq-container
 
 ## Compiling and Running Unit Tests
 
-- Use the python script:
+- `cd` into `DAQ_System/Tests` and use the python script:
 ```
-python3 ./DAQ_System/Tests/run_tests.py
+python3 run_tests.py
 ```
 
-- Alternatively, perform the following commands manually:
+- **Alternatively**, perform the following commands manually:
 Move to the unit tests directory:
 ```
 cd DAQ_System/Tests
 ```
 
 Link dependencies:
+Note that omitting `-G "Ninja"` will cause cmake to build with Make instead of Ninja — making the build process slower.
 ```
-cmake -S . -B ./build
+cmake -G "Ninja" -S . -B ./build
 ```
 
 Compile tests:
