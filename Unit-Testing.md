@@ -1,14 +1,19 @@
 ## Building the Linux Environment using Docker
-Note: If on Windows, it may be best to run these commands on command prompt instead of on Git Bash
 
-- `cd` into `./DAQ_System`
-- Build the docker image using the Dockerfile:
+Build the docker image using the Dockerfile:
+```
+cd ./DAQ_System
+```
 ```
 docker build -t ubuntu-build-image ./Tests
 ```
 
-- Using the image, create a container, start the container, and mount the volume to the project:
-  - Note that this command must be used at the shared parent directory of both `Tests/` and the firmware.
+![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/0029bef5-44ca-455f-894b-4bf8f995d6d0)
+
+
+Using the image, create a container, start the container, and mount the volume to the project:
+- Note that this command must be used at the shared parent directory of both `Tests/` and the firmware.
+- Execute this specific command in command prompt, _not_ git bash. Git bash somehow alters the path and causes an error.
 ```
 docker run -itd --name daq-container -v .:/DAQ_System ubuntu-build-image
 ```
@@ -17,40 +22,58 @@ Attach the image's terminal input/output to yours:
 ```
 docker attach daq-container
 ```
-- The first two commands only have to be done once. Your host PC will store the docker image and docker container.
-- To use the docker Linux environment in a later session, simply use the `attach` command and repeat the steps below.
+
+The first two commands only have to be done once. Your host PC will store the docker image and docker container.
+To use the docker Linux environment in a later session, simply use the `attach` command and repeat the steps below.
 
 ## Compiling and Running Unit Tests
 
-- `cd` into `DAQ_System/Tests` and use the python script:
+Use CMake to generate a build system:
+- Specify Ninja as the build system with the `-G` flag. Omitting this flag will default to using Make for the compilation process, which is slower than Ninja.
+- Specify the path to the source code to be built with the `-S` flag.
+- Specify the path for storing the build output (cache, executable, etc.)
+  - Creates the `DAQ_System/Tests/build` folder if it does not exist.
+  - This is where configurations for the Ninja build system are stored.
+  - This command needs to be used only when you need to create this folder.
 ```
-python3 run_tests.py
-```
-
-- **Alternatively**, perform the following commands manually:
-Move to the unit tests directory:
-```
-cd DAQ_System/Tests
-```
-
-Link dependencies:
-Note that omitting `-G "Ninja"` will cause cmake to build with Make instead of Ninja — making the build process slower.
-```
-cmake -G "Ninja" -S . -B ./build
+"cmake -G \"Ninja\" -S . -B ./build"
 ```
 
-Compile tests:
+For compiling, move into the new folder (your build system environment). From here on out, we only need to use Ninja commands.
 ```
-cmake --build ./build
+cd build
 ```
+
+
+Compile the GoogleTest framework and our unit tests:
+- Ninja detects when the shell terminal is used and automatically overwrites the same terminal line. To see a multi-line output of the order in which the files are being built, concatenate and print the output using `cat`. That is, use the `ninja | cat -` command instead.
+- If seeing every detail of the output is necessary, use `ninja -v` to enable verbose (ugly, but informative) output.
+- Otherwise, the below command will show the build output in only one line.
+```
+ninja
+```
+
+![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/4ea287ef-a06f-44d3-93a6-6acccbafecdf)
+
 
 Run the resulting executable:
 ```
-./build/daq-unit-tests
+./daq-unit-tests
 ```
 
-- You should see the following output:
+![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/e354348f-db20-4aaa-9e6e-ad6d6278d5b2)
+
+When you are done, type `exit` to leave the container.
+
+## Good to Know
+It is worth noting that building with `make` instead of `ninja` more explicitly shows how a file is compiled to a target link library. That is, the output shows the `hello_tests.cc` was built and linked into the `daq-unit-tests` target link library (executable). This more accurately reflects the `CMakeLists.txt` file and may be helpful to keep in mind when adding more files to be linked.
 
 ![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/7bfa0a22-5901-4b56-baa7-e9c8b239650a)
 
-- When you are done, type `exit` to leave the container.
+To see a graph of how the unit tests source code is built into the resulting executable, install `graphviz` for its `dot` command and generate the graph as a .png file:
+```
+sudo apt-get install -y graphviz
+ninja -t graph daq-unit-tests | dot -Tpng -ograph.png
+```
+
+![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/4b499e21-9188-4d72-b059-cdc8afe22e99)
