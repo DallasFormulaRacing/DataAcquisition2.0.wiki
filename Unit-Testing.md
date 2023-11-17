@@ -1,3 +1,10 @@
+## Table of Contents
+- [Building the Linux Environment using Docker](#building-the-linux-environment-using-docker)
+- [Compiling and Running Unit Tests](#compiling-and-running-unit-tests)
+- [Cleaning Build Files](#cleaning-build-files)
+- [Good to Know](#good-to-know)
+
+
 ## Building the Linux Environment using Docker
 
 Build the docker image using the Dockerfile:
@@ -63,6 +70,15 @@ Run the resulting executable:
 
 ![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/e354348f-db20-4aaa-9e6e-ad6d6278d5b2)
 
+## Cleaning Build Files
+Sometimes, a "clean build is necessary." That is, to clean (remove all "dirty" or old build files) and re-build from scratch. You only need two commands:
+```
+ninja clean
+ninja
+```
+
+If there is any doubt of whether absolutely everything is removed (such as cached files), you can manually delete the `./build` folder and re-run the `cmake` command to recreate it with new build system configurations.
+
 When you are done, type `exit` to leave the container.
 
 ## Good to Know
@@ -74,6 +90,7 @@ To see a graph of how the unit tests source code is built into the resulting exe
 - Install `graphviz` for its `dot` command.
 - Generate the graph as a .png file.
 - The .png file will be stored in the `./build` folder.
+- You may have to zoom in.
 ```
 sudo apt-get install -y graphviz
 ninja -t graph daq-unit-tests | dot -Tpng -ograph.png
