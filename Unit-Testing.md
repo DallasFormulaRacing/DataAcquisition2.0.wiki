@@ -43,7 +43,7 @@ Use CMake to generate a build system:
   - This is where configurations for the Ninja build system are stored.
   - This command needs to be used only when you need to create this folder.
 ```
-cmake -G \"Ninja\" -S . -B ./build
+cmake -G "Ninja" -S . -B ./build
 ```
 
 For compiling, move into the new folder (your build system environment). From here on out, we only need to use Ninja commands.
