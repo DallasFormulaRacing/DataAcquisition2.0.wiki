@@ -36,7 +36,7 @@ Use CMake to generate a build system:
   - This is where configurations for the Ninja build system are stored.
   - This command needs to be used only when you need to create this folder.
 ```
-"cmake -G \"Ninja\" -S . -B ./build"
+cmake -G \"Ninja\" -S . -B ./build
 ```
 
 For compiling, move into the new folder (your build system environment). From here on out, we only need to use Ninja commands.
@@ -70,7 +70,10 @@ It is worth noting that building with `make` instead of `ninja` more explicitly 
 
 ![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/7bfa0a22-5901-4b56-baa7-e9c8b239650a)
 
-To see a graph of how the unit tests source code is built into the resulting executable, install `graphviz` for its `dot` command and generate the graph as a .png file:
+To see a graph of how the unit tests source code is built into the resulting executable:
+- Install `graphviz` for its `dot` command.
+- Generate the graph as a .png file.
+- The .png file will be stored in the `./build` folder.
 ```
 sudo apt-get install -y graphviz
 ninja -t graph daq-unit-tests | dot -Tpng -ograph.png
