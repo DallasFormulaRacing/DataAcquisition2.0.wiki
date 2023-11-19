@@ -97,3 +97,9 @@ ninja -t graph daq-unit-tests | dot -Tpng -ograph.png
 ```
 
 ![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/4b499e21-9188-4d72-b059-cdc8afe22e99)
+
+## Official Docs
+- [Docker](https://docs.docker.com/get-started/overview/)
+- [Google Test](https://google.github.io/googletest/)
+- [CMake](https://cmake.org/cmake/help/latest/index.html)
+- [Ninja](https://ninja-build.org/manual.html)
