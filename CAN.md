@@ -78,3 +78,13 @@ How do we configure FD to work with 2.0?
 * [Modified NoMutex](https://github.com/pilotak/NoMutexCAN)
   * [Issues with Mutex implementation](https://os.mbed.com/questions/78159/CAN-Example-dosent-work-with-MBED-OS/)
   * [Printing](https://os.mbed.com/questions/87386/Facing-issue-in-canreadCANMessage-msg/)
+
+
+Input to be expected from ECU sensors:
+  - [ ] RPM
+  - [ ] TPS
+  - [ ] Fuel Open Time
+  - [ ] Ignition Angle
+  - [ ] Barometer
+  - [ ] MAP
+  - [ ] Lambda 
