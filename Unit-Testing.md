@@ -36,6 +36,10 @@ To use the docker Linux environment in a later session, simply use the `attach` 
 
 ## Compiling and Running Unit Tests
 
+```
+cd Tests
+```
+
 Use CMake to generate a build system:
 - Specify Ninja as the build system with the `-G` flag. Omitting this flag will default to using Make for the compilation process, which is slower than Ninja.
 - Specify the path to the source code to be built with the `-S` flag.
