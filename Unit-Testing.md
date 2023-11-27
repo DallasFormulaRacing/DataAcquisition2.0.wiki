@@ -35,7 +35,7 @@ The first two commands only have to be done once. Your host PC will store the do
 To use the docker Linux environment in a later session, simply use the `attach` command and repeat the steps below.
 
 ## Compiling and Running Unit Tests
-
+Once you are running in the container, move into the unit testing directory:
 ```
 cd Tests
 ```
