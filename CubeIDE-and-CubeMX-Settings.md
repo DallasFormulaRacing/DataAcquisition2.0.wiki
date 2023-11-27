@@ -29,6 +29,19 @@ Right-click project > Properties > C/C++ Build > Settings > MCU Settings > Enabl
 
 ![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/26ff3a0e-6f11-47f2-8a61-16777b25b43e)
 
+This caused the following errors/warnings:
+
+![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/1b2b2c31-bff8-42bc-ad8b-b1faa967657c)
+
+![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/1886b0d0-2161-4ab3-932c-7287dda35c55)
+
+To fix this, the following functions were added to the `retarget` files with empty implementations:
+- `_getpid()`
+- `_kill()`
+- `_exit()`
+
+Although this enables floating point values for printing, the floats are printed on the serial console only if the firmware is compiled/flashed with CubeIDE.
+
 ### Separating C & C++
 - Reference article: [Where to add new h and cpp file in stm32cubeide project](https://stackoverflow.com/questions/68306194/where-to-add-new-h-and-cpp-file-in-stm32cubeide-project)
 - Creating a separate `Program/` folder with `app.hpp` and `app.cpp` that contains a new super loop function to escape from the auto-generated `main.c` super loop.
