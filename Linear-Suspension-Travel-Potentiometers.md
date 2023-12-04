@@ -6,7 +6,6 @@
 - [2022 Implementation: Using Mbed Library](#2022-implementation-using-mbed-library)
 
 
-
 # 2023 Implementation: SLS 1322-3
 [![SLS 1322-3 Product Link](https://github.com/DallasFormulaRacing/DataAcquisition2.0/blob/develop/Images/LinPots/SLS1300_product_pic.jpg?raw=true)](https://www.activesensors.com/products/linear-position-sensors/general-purpose-linear-potentiometers)
 
@@ -55,6 +54,11 @@ void cppMain() {
 	displacement_inches = lin_pot->DisplacementInches();
 }
 ```
+
+### CubeMX Settings
+Per analog pin:
+- Enable the anlog channel, such as `IN0` (channel 0)
+- Continuous conversion: `Enabled`
 
 # 2022 Implementation: Using Mbed Library
 The below example relies on the Mbed library. This project has moved to using only STM's HAL and no longer supports firmware component written with Mbed.
