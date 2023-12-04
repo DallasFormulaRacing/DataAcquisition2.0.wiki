@@ -8,10 +8,11 @@
 
 ## Building the Linux Environment using Docker
 
+```
+cd ./Project
+```
+
 Build the docker image using the Dockerfile:
-```
-cd ./DAQ_System
-```
 ```
 docker build -t ubuntu-build-image ./Tests
 ```
@@ -23,7 +24,7 @@ Using the image, create a container, start the container, and mount the volume t
 - Note that this command must be used at the shared parent directory of both `Tests/` and the firmware.
 - Execute this specific command in command prompt, _not_ git bash. Git bash somehow alters the path and causes an error.
 ```
-docker run -itd --name daq-container -v .:/DAQ_System ubuntu-build-image
+docker run -itd --name daq-container -v .:/Project ubuntu-build-image
 ```
 
 Attach the image's terminal input/output to yours:
