@@ -8,6 +8,8 @@
 
 ## Building the Linux Environment using Docker
 
+First, install [Docker Desktop](https://www.docker.com/products/docker-desktop/). Creating an account is not necessary for our use case.
+
 ```
 cd ./Project
 ```
