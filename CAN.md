@@ -14,6 +14,21 @@
 - [Understanding J1939](https://www.influxbigdata.in/j1939)
 - [Colorato State University presentation](https://www.engr.colostate.edu/~jdaily/CyberBoat/Introduction%20to%20SAE%20J1939%20-%20CyberBoat%202022.pdf)
 
+A bunch of tabs from the other day...
+- [standard vs extended](https://medium.com/@mohammednumeir13/can-protocol-standard-vs-extended-can-5f0c89b47426)
+- [types of CAN frames](https://medium.com/@mohammednumeir13/can-protocol-types-of-can-frames-51c8444176bb)
+- [error detection & fault confinement](https://medium.com/@mohammednumeir13/can-protocol-can-error-detection-and-fault-confinement-c13c2cdea2ed)
+- [CAN in stm32](https://medium.com/@mohammednumeir13/can-protocol-can-error-detection-and-fault-confinement-c13c2cdea2ed)
+- [CAN in stm32 part 2](https://medium.com/@harshdixit1981/can-protocol-in-stm32-part-ii-59c9fb75b6e2)
+- [CAN VS CAN FD](https://www.influxbigdata.in/post/can-vs-can-fd-know-the-difference-simple-explanation#:~:text=The%20significant%20difference%20lies%20in,0%2D64%20bytes%20per%20frame.)
+- [CAN paper](https://www.eecs.umich.edu/courses/eecs461/doc/CAN_notes.pdf)
+- [CSS: intro to j1939](https://www.csselectronics.com/pages/j1939-explained-simple-intro-tutorial)
+- [The relationship between SAE-J1939 and CAN2.0](https://www.cdebyte.com/news/414)
+- [CSS: CAN ID to PGN converter](https://www.csselectronics.com/pages/j1939-pgn-conversion-tool)
+- [CSS: CAN ID to PGN converter spreadsheet](https://docs.google.com/spreadsheets/d/10f7-TFU9oViSQZYGFYVPDia2w1hd5eOPMlgJXmx31Lg/edit#gid=1130918092)
+- [app laher](https://www.autonerdz.com/yabbfiles/Attachments/j1939-71.pdf)
+- 
+
 ## CAN FD
 * STMicroelectronics
   * [External Loopback Mode](https://www.youtube.com/watch?v=4xVnlDdouBg)
