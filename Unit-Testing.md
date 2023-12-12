@@ -26,12 +26,12 @@ Using the image, create a container, start the container, and mount the volume t
 - Note that this command must be used at the shared parent directory of both `Tests/` and the firmware.
 - Execute this specific command in command prompt, _not_ git bash. Git bash somehow alters the path and causes an error.
 ```
-docker run -itd --name daq-container -v .:/Project ubuntu-build-image
+docker run -itd --name daq-test-container -v .:/Project ubuntu-build-image
 ```
 
 Attach the image's terminal input/output to yours:
 ```
-docker attach daq-container
+docker attach daq-test-container
 ```
 
 The first two commands only have to be done once. Your host PC will store the docker image and docker container.
