@@ -9,6 +9,7 @@
 - [Branch Naming Convention](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/branch-naming-convention)
 - [Style Guide](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Style-Guide)
 - [Unit Testing](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Unit-Testing)
+- [Source Code Docs](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Source-Code-Docs)
 - [Environment Troubleshooting](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki/Environment-Troubleshooting)
 
 **Firmware Design**
