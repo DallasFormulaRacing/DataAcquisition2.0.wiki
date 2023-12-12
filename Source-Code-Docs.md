@@ -1,8 +1,23 @@
+Build image:
+```
+docker build -t ubuntu-docs-image ./Docs
+```
+
+Create and start container
+```
+docker run -itd --name daq-docs-container ubuntu-docs-image
+```
+
+Enter the container
+```
+docker attach daq-docs-container
+```
+
 Auto-rebuild:
 ```
 cd Project
 ```
-
+Ignore the `Docs/_build/xml/` directory using a regular expression
 ```
 sphinx-autobuild --re-ignore xml/ Docs Docs/_build/html
 ```
