@@ -16,7 +16,7 @@ cd ./Project
 
 Build the docker image using the Dockerfile:
 ```
-docker build -t ubuntu-build-image ./Tests
+docker build -t ubuntu-tests-image ./Tests
 ```
 
 ![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/0029bef5-44ca-455f-894b-4bf8f995d6d0)
@@ -26,7 +26,7 @@ Using the image, create a container, start the container, and mount the volume t
 - Note that this command must be used at the shared parent directory of both `Tests/` and the firmware.
 - Execute this specific command in command prompt, _not_ git bash. Git bash somehow alters the path and causes an error.
 ```
-docker run -itd --name daq-test-container -v .:/Project ubuntu-build-image
+docker run -itd --name daq-test-container -v .:/Project ubuntu-tests-image
 ```
 
 Attach the image's terminal input/output to yours:
