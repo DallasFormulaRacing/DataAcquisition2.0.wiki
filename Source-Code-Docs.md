@@ -8,6 +8,11 @@ Create and start container
 docker run -itd --name daq-docs-container ubuntu-docs-image
 ```
 
+Or, for port forwarding
+```
+docker run -itd -p 8000:8000 --name daq-docs-container ubuntu-docs-image
+```
+
 Enter the container
 ```
 docker attach daq-docs-container
