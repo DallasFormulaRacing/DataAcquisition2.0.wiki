@@ -1,28 +1,77 @@
-Build image:
+## Generating & Viewing Documentation
+
+Move into the project directory:
+```
+cd Project
+```
+
+Build the Docker image:
 ```
 docker build -t ubuntu-docs-image ./Docs
 ```
 
-Create and start container
+
+### Auto-build
+
+Create and start the container with auto-build:
 ```
-docker run -itd --name daq-docs-container ubuntu-docs-image
+docker run --rm -it --init -p 8000:8000 --name daq-docs-container -v .:/Project ubuntu-docs-image
+```
+- To view the doc pages, go to [localhost:8000](http://localhost:8000/) in your browser.
+- Changes to doc files (`.rst` or `.md` files) will be automatically re-built and displayed.
+- When done, cancel the process with `Ctrl+C`. This will delete the container and stop serving the doc pages on port 8000.
+- Note that this command must be re-run if making changes to the doc comments in the source code.
+
+If successful, you will see some output that is similar to the following:
+
+![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/4971017a-2e58-4a60-8686-1c0937744f49)
+
+
+### Manual
+
+Alternatively, you can build the docs manually.
+
+Create and start container:
+```
+docker run --entrypoint=/bin/bash -itd -p 8000:8000 --name daq-docs-container -v .:/Project ubuntu-docs-image
 ```
 
-Or, for port forwarding
-```
-docker run -itd -p 8000:8000 --name daq-docs-container -v .:/Project ubuntu-docs-image
-```
+- Here, the container is not automatically deleted.
+- The container is overwritten to do nothing (using `--entrypoint-/bin/bash`) instead of the starting command (specified with `CMD []` at the end of the Dockerfile
 
-Enter the container
+Enter the container:
 ```
 docker attach daq-docs-container
 ```
 
-Auto-rebuild:
+Move into the Docs directory:
 ```
-cd Project
+cd Docs
 ```
-Ignore the `Docs/_build/xml/` directory using a regular expression
+
+Clean old previous builds:
 ```
-sphinx-autobuild --re-ignore xml/ Docs Docs/_build/html
+make clean
 ```
+
+Generate docs:
+```
+make html
+```
+
+- You will not have newly generated docs as HTML files in `Project/Docs/_build/html`.
+- The main landing page is `index.html`.
+- To view the site, you can open any of these HTML files in Chrome.
+- You can also use the [Live Preview](https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server) VSCode extension by right-clicking `index.html` and selecting "Preview".
+- When you are done, type `Ctrl+D` to exit the container.
+
+Note that you can run the following command for auto-building:
+
+```
+sphinx-autobuild --re-ignore xml/ --port 8000 --host 0.0.0.0 Docs Docs/_build/html
+```
+- This is the command automatically used when the docker container starts if you were to follow the [Auto-build](#auto-build) approach.
+- Must be used in the `Project/` directory, unless you change the parameters.
+
+
+
