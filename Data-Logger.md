@@ -1,4 +1,3 @@
-TODO: Use a circular queue (aka circular ring buffer) to overwrite the oldest data payload. However, in practice, that means we are missing a timestamp — would that be desirable?
 
 
 ### Implementation
