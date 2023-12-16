@@ -1,21 +1,19 @@
 # Layered Architecture
 
 ### Application Layer
-* High-level code
-* Will mostly consist of logic rather than nitty-gritty details
-* Will not be constrained to a particular product
+  - High-level code.
+  - Will mostly consist of logic rather than nitty-gritty details.
+  - Will not be constrained to a particular product.
 
 ### Adapters Layer
-* Low-level code
-* Consists of anything requiring a connection or port to the outside world
-* Will consist of libraries to easily make use of the sensors and external devices
-* **Product-specific** code
+  - Low-level code.
+  - Consists of drivers. That is, libraries to support sensors and external devices
+  - Product-specific code.
 
 ### Platform Layer
-* Low-level code
-* The components defined in the previous two layers will be put together here, and called from main.cpp
-* May consist of anything that is very low-level (e.g., peripherals)
-* **Platform-dependent** code in respect to the microcontroller board or microprocessor (although, ST's HAL & ARM's Mbed libraries should take care of most of this)
+  - Low-level code.
+  - Access to microcontroller peripherals.
+  - Platform-specific code. Such as, making use of I2C on an STM32 with the HAL library vs. on a TI microcontroller.
 
 ```mermaid
 classDiagram
