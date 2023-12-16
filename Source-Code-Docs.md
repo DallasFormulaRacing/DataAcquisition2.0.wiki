@@ -17,7 +17,7 @@ Create and start the container with auto-build:
 ```
 docker run --rm -it --init -p 8000:8000 --name daq-docs-container -v .:/Project ubuntu-docs-image
 ```
-- To view the doc pages, go to [localhost:8000](http://localhost:8000/) in your browser.
+
 - Changes to doc files (`.rst` or `.md` files) will be automatically re-built and displayed.
 - When done, cancel the process with `Ctrl+C`. This will delete the container and stop serving the doc pages on port 8000.
 - Note that this command must be re-run if making changes to the doc comments in the source code.
@@ -26,10 +26,16 @@ If successful, you will see some output that is similar to the following:
 
 ![image](https://github.com/DallasFormulaRacing/DataAcquisition2.0/assets/71054319/4971017a-2e58-4a60-8686-1c0937744f49)
 
+- You will now have newly generated docs as HTML files in `Project/Docs/_build/html`.
+- The main landing page is `index.html`.
+- To view the doc pages, go to [localhost:8000](http://localhost:8000/) in your browser.
+- Alternatively, the [Live Preview](https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server) VSCode extension may be more performant. You can then view the docs by right-clicking `index.html` and selecting "Show Preview." The resulting VSCode window can be popped out into your browser.
+- Alternatively, you can manually open the HTML files on Chrome through the file explorer.
 
-### Manual
 
-Alternatively, you can build the docs manually.
+### Manual Build
+
+As opposed to using Docker to build and serve the docs to you, you can build the docs manually inside the container.
 
 Create and start container:
 ```
@@ -49,6 +55,26 @@ Move into the Docs directory:
 cd Docs
 ```
 
+Re-build docs:
+```
+sphinx-build . ./_build
+```
+
+When you are done, type `Ctrl+D` to exit the container.
+
+
+Note that you can run the following command for auto-building:
+
+```
+sphinx-autobuild --re-ignore xml/ --port 8000 --host 0.0.0.0 Docs Docs/_build/html
+```
+- This is the command automatically used when the docker container starts if you were to follow the [Auto-build](#auto-build) approach.
+- Must be used in the `Project/` directory, unless you change the parameters.
+
+### Manual Makefile Build (Soon to be Deprecated)
+
+Sphinx has reported that the Makefile may be going deprecated. So, the `sphinx-build` command tool is preferred.
+
 Clean old previous builds:
 ```
 make clean
@@ -59,19 +85,7 @@ Generate docs:
 make html
 ```
 
-- You will not have newly generated docs as HTML files in `Project/Docs/_build/html`.
-- The main landing page is `index.html`.
-- To view the site, you can open any of these HTML files in Chrome.
-- You can also use the [Live Preview](https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server) VSCode extension by right-clicking `index.html` and selecting "Preview".
-- When you are done, type `Ctrl+D` to exit the container.
 
-Note that you can run the following command for auto-building:
-
-```
-sphinx-autobuild --re-ignore xml/ --port 8000 --host 0.0.0.0 Docs Docs/_build/html
-```
-- This is the command automatically used when the docker container starts if you were to follow the [Auto-build](#auto-build) approach.
-- Must be used in the `Project/` directory, unless you change the parameters.
 
 
 
