@@ -1,3 +1,22 @@
+## Table of Contents
+- [How it Works](#how-it-works)
+- [Generating & Viewing Documentation](#generating--viewing-documentation)
+  1. [Auto-build with HTTP Server](#auto-build-with-http-server)
+  2. [Manual Build](#manual-build)
+  3. [Manual Makefile Build (Soon to be Deprecated)](#manual-makefile-build-soon-to-be-deprecated)
+
+## How it Works
+
+Three tools are used for our API documentation:
+- [Doxygen](https://www.doxygen.nl/manual/starting.html) — A standardized tool for generating docs by scanning C/C++ source code.
+- [Sphinx](https://www.sphinx-doc.org/en/master/) — A more modernized documentation tool.
+- [Breathe](https://breathe.readthedocs.io/en/latest/index.html) — For connecting Doxygen and Sphinx together.
+
+Doxygen does a great job, and is reliable — but looks somewhat outdated. For a fresh look, Sphinx is used by building the final HTML pages. Doxygen has been configured to generate XML files in addition to HTML files. Breathe will take these XML files as an input and somehow allows Sphinx to generate HTML pages. This offers us the following benefits:
+- Using a `sphinx-build` command instead of creating a build system with CMake or Makefiles.
+- Flexible personalization of themes and colors.
+- Enabling auto-building and serving with an HTTP server using the [sphinx-autobuild](https://github.com/executablebooks/sphinx-autobuild) tool.
+
 ## Generating & Viewing Documentation
 
 Move into the project directory:
@@ -11,7 +30,7 @@ docker build -t ubuntu-docs-image ./Docs
 ```
 
 
-### Auto-build
+### Auto-build with HTTP Server
 
 Create and start the container with auto-build:
 ```
@@ -84,8 +103,5 @@ Generate docs:
 ```
 make html
 ```
-
-
-
 
 
