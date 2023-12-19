@@ -34,6 +34,7 @@ A bunch of tabs from the other day...
   * [External Loopback Mode](https://www.youtube.com/watch?v=4xVnlDdouBg)
   * [FDCAN Normal Operating Mode](https://www.youtube.com/watch?v=xGRvVKfs2-0)
   * Application Note - [Intro to FDCAN peripherals for stm32 product classes](https://www.st.com/resource/en/application_note/an5348-introduction-to-fdcan-peripherals-for-stm32-product-classes-stmicroelectronics.pdf)
+  * High-level Basix Extended [bxCAN peripheral](https://www.st.com/resource/en/product_training/STM32F7_Peripheral_bxCAN.pdf)
 * ControllersTech
   * [Loopback Mode](https://www.youtube.com/watch?v=kXyzaaSk6Qs)
   * [Loopback Mode, filter config](https://www.youtube.com/watch?v=JfWlIY0zAIc)
