@@ -7,4 +7,3 @@
 ## Docs
 * [Datasheet](https://www.melexis.com/en/documents/documentation/datasheets/datasheet-mlx90614)
 * [Product Page](https://www.sparkfun.com/products/9570)
-* <a href="http://google.com/" target="">Hello, world!</a>
