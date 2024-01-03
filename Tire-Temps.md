@@ -7,4 +7,4 @@
 ## Docs
 * [Datasheet](https://www.melexis.com/en/documents/documentation/datasheets/datasheet-mlx90614)
 * [Product Page](https://www.sparkfun.com/products/9570)
-* <a href="placeholder.com" target="_blank">Opens in new tab</a>
+* <a href="www.melexis.com/en/documents/documentation/datasheets/datasheet-mlx90614" target="_blank">Opens in new tab</a>
