@@ -40,7 +40,7 @@ To use the docker Linux environment in a later session, simply use the `attach` 
 ## Compiling and Running Unit Tests
 Once you are running in the container, move into the unit testing directory:
 ```
-cd Tests
+cd Project/Tests
 ```
 
 Use CMake to generate a build system:
