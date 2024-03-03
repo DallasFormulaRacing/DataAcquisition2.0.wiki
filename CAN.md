@@ -67,6 +67,7 @@ How do we configure FD to work with 2.0?
 * [Bit Timing Calculator for CAN FD](https://www.kvaser.com/support/calculators/can-fd-bit-timing-calculator/)
 * [Timing Calculations](http://www.bittiming.can-wiki.info/)
 * [Baud Rate Calculator](https://www.seeedstudio.com/blog/2020/06/05/mcp2515-can-bus-arduino-tutorial-getting-started-interfacing-applications/)
+* [Timing requirements explained](https://www.nxp.com/docs/en/application-note/AN1798.pdf)
 
 ## ECU
 * [ECU Product Page & Docs](https://pe-ltd.com/product/pe3-8400p/)
