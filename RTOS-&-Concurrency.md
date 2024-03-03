@@ -35,6 +35,16 @@ Interrupt signals preempt over all tasks by default.
 
 ## Rate-Monotonic Scheduling (RMS)
 
+## Payload
+
+The data struct may be able to make do with atomic variables, without a mutex. In fact, we can make the struct itself atomic.
+
+- https://stackoverflow.com/questions/2797891/is-is-necessary-to-create-a-mutex-for-a-read-only-thread-and-a-write-only-thread
+- https://stackoverflow.com/questions/68916493/qt-do-i-need-a-mutex-if-there-is-only-one-writer-thread
+- https://stackoverflow.com/questions/31978324/what-exactly-is-stdatomic
+
+
+
 # Mbed
 - Based off of CMSIS-RTOS, which is not an RTOS itself — tt's a wrapper API layer for portability
 - Mbed does not use FreeRTOS under the hood, it may be using Keil RTX
