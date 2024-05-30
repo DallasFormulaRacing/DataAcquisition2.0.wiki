@@ -19,7 +19,7 @@ Doxygen does a great job, and is reliable — but looks somewhat outdated. For a
 
 ## Generating & Viewing Documentation
 
-Move into the project directory:
+Move into the project directory in the DFR-Firmware-Libraries submodule:
 ```
 cd Project
 ```
